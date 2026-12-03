@@ -126,11 +126,11 @@
   </main>
 
   <!-- ========================================== -->
-  <!-- 3. LOWER SECTION (PAYMENT, REVIEWS, TRUST) -->
+  <!-- 3. LOWER SECTION (PAYMENT, 7-SEC REVIEWS)  -->
   <!-- ========================================== -->
   <section class="w-full border-t border-slate-800/80 bg-[#0c111e] py-8 space-y-8">
     <div class="max-w-7xl mx-auto w-full px-3 sm:px-6 lg:px-8 space-y-8">
-      
+
       <!-- PAYMENT SECTION: BOTH NAGAD & BINANCE -->
       <div class="p-5 sm:p-6 rounded-3xl bg-[#0d1322] border border-slate-800 space-y-4">
         <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-slate-800/80 pb-3">
@@ -195,17 +195,12 @@
           <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
             <div class="flex items-center justify-between gap-2">
               <div>
-                <span class="text-[10px] text-slate-400 font-bold uppercase block">Binance Pay ID:</span>
+                <span class="text-[10px] text-slate-400 font-bold uppercase block">Binance ID / Pay ID:</span>
                 <span class="text-xl font-mono font-black text-yellow-400">1292487668</span>
+                <span class="text-[10px] text-slate-500 block">Zero Fee USDT · Pay ID / Binance ID</span>
               </div>
-              <button onclick="copyText('1292487668', this)" class="px-3 py-1 rounded-lg bg-yellow-400 text-slate-950 font-black text-xs cursor-pointer">
-                Pay ID কপি
-              </button>
-            </div>
-            <div class="pt-1 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
-              <span>UID: 1292487668</span>
-              <button onclick="copyText('58291171', this)" class="text-yellow-400 hover:underline cursor-pointer text-[11px]">
-                UID কপি
+              <button onclick="copyText('1292487668', this)" class="px-3.5 py-1.5 rounded-lg bg-yellow-400 text-slate-950 font-black text-xs cursor-pointer">
+                ID কপি
               </button>
             </div>
           </div>
@@ -341,7 +336,7 @@
       <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px]">
         <span>নগদ: 01965291171</span>
         <span>·</span>
-        <span>Pay ID: 852911718</span>
+        <span>Binance ID: 1292487668</span>
         <span>·</span>
         <a href="https://wa.me/8801605617380" target="_blank" class="text-emerald-400 hover:underline">WhatsApp (+8801605617380)</a>
       </div>
@@ -485,12 +480,12 @@
   </aside>
 
   <!-- ========================================== -->
-  <!-- 8. APPLICATION LOGIC & REVIEWS ROTATION    -->
+  <!-- 7. APPLICATION LOGIC & REVIEWS ROTATION    -->
   <!-- ========================================== -->
   <script>
     const NAGAD_NUMBER = '01965291171';
-    const BINANCE_PAY_ID = '852911718';
-    const BINANCE_UID = '58291171';
+    const BINANCE_PAY_ID = '1292487668';
+    const BINANCE_UID = '1292487668';
     const WA_NUMBER = '8801605617380';
     const USD_RATE = 122;
 
@@ -565,7 +560,7 @@
       { id: 'esim-uz', country: 'Uzbekistan (উজবেকিস্তান)', flag: '🇺🇿', price: 1250, region: 'Asia', desc: 'উজবেকিস্তান ভ্রমণ ও নিরবচ্ছিন্ন হাই-স্পিড ডাটা সংযোগ।' }
     ];
 
-    // EXACT 50 REAL CUSTOMER REVIEWS (ONLY THESE SHOW IN THE GRID)
+    // EXACT 50 REAL CUSTOMER REVIEWS
     const rawReviews = [
       { name: 'তানভীর আহমেদ', loc: 'মিরপুর, ঢাকা', prod: '🇺🇸 USA WhatsApp Virtual Number', text: 'ভাই এক কথায় অসাধারণ! নগদে সেন্ড মানি করে TrxID দেয়ার মাত্র ৩ মিনিটের মধ্যে ভাইয়া আমাকে WhatsApp-এ কোড দিয়ে দিলেন।' },
       { name: 'মেহেদী হাসান রনি', loc: 'জিইসি মোড়, চট্টগ্রাম', prod: '🇬🇧 UK Virtual SIM Number', text: 'ইউকে নাম্বারটা দিয়ে সাথে সাথে বিজনেস হোয়াটসঅ্যাপ ভেরিফাই করে নিলাম। কোনো ধরনের সমস্যা ছাড়া ওটিপি চলে আসছে।' },
@@ -793,7 +788,7 @@
     }
 
     // ==============================================================
-    // 7-SECOND DYNAMIC REVIEWS ENGINE (50 HARDCODED REVIEWS)
+    // 7-SECOND DYNAMIC REVIEWS ENGINE (50 REVIEWS)
     // ==============================================================
     let reviewCycle = 0;
     let secondsLeft = 7;
@@ -902,17 +897,14 @@
         trxInput.placeholder = 'যেমন: 2984719385 অথবা 0x3f...';
         box.innerHTML = `
           <div class="flex items-center justify-between text-xs">
-            <span class="text-slate-300 font-bold">Binance Pay ID:</span>
+            <span class="text-slate-300 font-bold">Binance ID / Pay ID:</span>
             <span class="text-[10px] bg-yellow-400/20 text-yellow-400 px-2 py-0.5 rounded font-mono font-bold">Zero Fee USDT</span>
           </div>
           <div class="flex items-center justify-between bg-slate-900 p-2.5 rounded-xl border border-slate-800">
             <span class="text-lg font-mono font-black text-yellow-400">${BINANCE_PAY_ID}</span>
-            <button type="button" onclick="copyText('${BINANCE_PAY_ID}', this)" class="px-3 py-1 rounded-lg bg-yellow-400 text-slate-950 text-xs font-bold cursor-pointer">Pay ID কপি</button>
+            <button type="button" onclick="copyText('${BINANCE_PAY_ID}', this)" class="px-3 py-1 rounded-lg bg-yellow-400 text-slate-950 text-xs font-bold cursor-pointer">ID কপি</button>
           </div>
-          <div class="flex items-center justify-between text-[11px] text-slate-400 font-mono">
-            <span>UID: ${BINANCE_UID}</span>
-            <button type="button" onclick="copyText('${BINANCE_UID}', this)" class="text-yellow-400 hover:underline cursor-pointer">UID কপি</button>
-          </div>
+          <p class="text-[11px] text-slate-400">💡 Binance Pay থেকে <strong>${BINANCE_PAY_ID}</strong> আইডিতে USDT সেন্ড করে Order ID / TxID দিন।</p>
         `;
       }
     }
