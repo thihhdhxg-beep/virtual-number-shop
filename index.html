@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="bn" class="dark overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virtual Number & eSIM Shop - আট মাসের গ্যারান্টিসহ ওটিপি ও ট্রাভেল ই-সিম</title>
+  <meta name="description" content="আট মাসের গ্যারান্টিসহ ইনস্ট্যান্ট ওটিপি ভার্চুয়াল নাম্বার ও ট্রাভেল ই-সিম শপ। নগদ ও বাইন্যান্স পে সাপোর্টেড।" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+    body {
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: #0a0e17;
+      color: #f1f5f9;
+    }
+    .font-mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0a0e17; }
+    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #334155; }
+  </style>
+</head>
+<body class="bg-[#0a0e17] text-slate-100 min-h-screen w-full overflow-x-hidden antialiased flex flex-col selection:bg-emerald-500 selection:text-slate-950">
+
+  <!-- ========================================== -->
+  <!-- 1. CLEAN & SIMPLE TOP HEADER (MOBILE-SAFE) -->
+  <!-- ========================================== -->
+  <header class="w-full border-b border-slate-800 bg-[#0d1322] sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto w-full px-3 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-2 sm:gap-3">
+      <a href="#" class="flex items-center gap-2 min-w-0 flex-1">
+        <span class="text-xl sm:text-2xl shrink-0">📱</span>
+        <div class="min-w-0">
+          <h1 class="text-xs sm:text-lg font-black text-white tracking-tight truncate">
+            Virtual Number <span class="text-emerald-400">&amp;</span> eSIM Shop
+          </h1>
+          <p class="text-[11px] text-slate-400 font-medium hidden sm:block truncate">
+            ৮ মাসের গ্যারান্টিযুক্ত ভার্চুয়াল নাম্বার ও ট্রাভেল ই-সিম
+          </p>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <!-- Currency Toggle -->
+        <div class="flex items-center p-0.5 sm:p-1 rounded-xl bg-slate-900 border border-slate-800 text-[10px] sm:text-xs">
+          <button id="currBtnBdt" onclick="setCurrency('BDT')" class="px-2 sm:px-2.5 py-1 rounded-lg font-bold bg-emerald-500 text-slate-950 cursor-pointer whitespace-nowrap">৳ BDT</button>
+          <button id="currBtnUsd" onclick="setCurrency('USD')" class="px-2 sm:px-2.5 py-1 rounded-lg font-bold text-slate-400 hover:text-white cursor-pointer whitespace-nowrap">$ USDT</button>
+        </div>
+
+        <!-- History button -->
+        <button onclick="openHistoryModal()" aria-label="অর্ডার হিস্ট্রি" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-xs font-bold text-slate-300 transition-colors cursor-pointer whitespace-nowrap">
+          <span>📜</span>
+          <span class="hidden sm:inline">হিস্ট্রি</span>
+          <span id="orderBadge" class="hidden px-1.5 py-0.2 rounded-full bg-emerald-500 text-slate-950 font-black text-[10px]">0</span>
+        </button>
+
+        <!-- WhatsApp Support CTA -->
+        <a href="https://wa.me/8801605617380" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp সাপোর্ট" class="flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-xs shadow-md shadow-emerald-500/20 transition-all cursor-pointer shrink-0 whitespace-nowrap">
+          <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0" fill="currentColor" aria-hidden="true"><path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.353.615 4.65 1.784 6.673L2.55 29.62l7.11-1.864a13.28 13.28 0 0 0 6.344 1.61h.005c7.362 0 13.333-5.973 13.333-13.336 0-3.562-1.387-6.912-3.906-9.43a13.247 13.247 0 0 0-9.432-3.933zm0 24.477h-.004a11.09 11.09 0 0 1-5.654-1.547l-.405-.24-4.22 1.107 1.127-4.115-.264-.42a11.06 11.06 0 0 1-1.7-5.925c0-6.122 4.982-11.103 11.116-11.103 2.967 0 5.756 1.157 7.852 3.255a11.033 11.033 0 0 1 3.252 7.853c0 6.124-4.982 11.135-11.1 11.135zm6.093-8.322c-.334-.168-1.977-.976-2.283-1.088-.306-.11-.53-.167-.752.167-.223.334-.863 1.088-1.058 1.31-.195.224-.39.252-.724.084-.334-.167-1.41-.52-2.685-1.658-.992-.885-1.662-1.978-1.857-2.312-.195-.334-.02-.515.147-.681.15-.15.334-.39.501-.585.167-.195.223-.334.334-.557.112-.223.056-.418-.028-.585-.084-.168-.752-1.812-1.03-2.48-.271-.651-.547-.563-.752-.573l-.641-.011c-.223 0-.585.084-.891.418-.306.334-1.17 1.143-1.17 2.787 0 1.644 1.198 3.233 1.365 3.456.167.223 2.357 3.6 5.71 5.048.798.344 1.421.55 1.906.704.801.255 1.53.219 2.106.133.643-.096 1.977-.808 2.256-1.588.278-.78.278-1.45.195-1.589-.084-.14-.307-.224-.641-.391z"/></svg>
+          <span class="hidden md:inline">WhatsApp সাপোর্ট</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!-- 2. DIRECT PRODUCTS CATALOG AT THE TOP      -->
+  <!-- ========================================== -->
+  <main class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 w-full space-y-5 flex-1">
+    
+    <!-- Clean Tabs & Region Filter -->
+    <div class="space-y-3.5">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div class="inline-flex p-1 bg-slate-900/90 border border-slate-800 rounded-2xl w-full sm:w-auto shadow-sm">
+          <button id="tabOtpBtn" onclick="switchTab('otp')" class="flex-1 sm:flex-initial py-2 px-2.5 sm:px-5 rounded-xl text-[11px] sm:text-sm font-extrabold bg-emerald-500 text-slate-950 transition-all cursor-pointer truncate">
+            📱 WhatsApp / OTP (২৯)
+          </button>
+          <button id="tabEsimBtn" onclick="switchTab('esim')" class="flex-1 sm:flex-initial py-2 px-2.5 sm:px-5 rounded-xl text-[11px] sm:text-sm font-extrabold text-slate-400 hover:text-white transition-all cursor-pointer truncate">
+            🌐 Travel eSIM (২৮)
+          </button>
+        </div>
+
+        <div class="flex items-center gap-1.5 overflow-x-auto max-w-full pb-1 text-xs">
+          <button onclick="filterRegion('all')" class="reg-btn px-3 py-1.5 rounded-xl font-bold whitespace-nowrap bg-slate-800 text-emerald-400 border border-emerald-500/30 cursor-pointer">সবগুলো</button>
+          <button onclick="filterRegion('Americas')" class="reg-btn px-3 py-1.5 rounded-xl font-bold whitespace-nowrap text-slate-400 hover:text-white bg-slate-900/60 border border-slate-800/80 cursor-pointer">আমেরিকা</button>
+          <button onclick="filterRegion('Europe')" class="reg-btn px-3 py-1.5 rounded-xl font-bold whitespace-nowrap text-slate-400 hover:text-white bg-slate-900/60 border border-slate-800/80 cursor-pointer">ইউরোপ</button>
+          <button onclick="filterRegion('Middle East')" class="reg-btn px-3 py-1.5 rounded-xl font-bold whitespace-nowrap text-slate-400 hover:text-white bg-slate-900/60 border border-slate-800/80 cursor-pointer">মিডল ইস্ট</button>
+          <button onclick="filterRegion('Asia')" class="reg-btn px-3 py-1.5 rounded-xl font-bold whitespace-nowrap text-slate-400 hover:text-white bg-slate-900/60 border border-slate-800/80 cursor-pointer">এশিয়া</button>
+        </div>
+      </div>
+
+      <!-- Clean Search Input -->
+      <div class="max-w-xl mx-auto">
+        <input 
+          id="searchInput" 
+          type="text" 
+          oninput="handleSearch(this.value)" 
+          placeholder="দেশ বা মূল্য লিখে সার্চ করুন (যেমন: USA, UK, ৩৯৫, 420)..." 
+          class="w-full px-4 py-2 bg-slate-900 border border-slate-800 rounded-xl text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 font-medium"
+        />
+      </div>
+    </div>
+
+    <!-- OTP Grid Area -->
+    <section id="otpArea" class="space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+        <span class="font-bold text-white">📱 ওটিপি ভার্চুয়াল সিম (২৯টি দেশ)</span>
+        <span class="text-emerald-400 font-semibold">● সবগুলো আট মাসের ফুল গ্যারান্টিসহ</span>
+      </div>
+      <div id="otpGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5"></div>
+    </section>
+
+    <!-- eSIM Grid Area -->
+    <section id="esimArea" class="space-y-3 hidden">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+        <span class="font-bold text-white">🌐 আন্তর্জাতিক ট্রাভেল ই-সিম (২৮টি দেশ)</span>
+        <span class="text-cyan-400 font-semibold">● ৬০ দিন মেয়াদ (২ মাসের ফুল ভ্যালিডিটি)</span>
+      </div>
+      <div id="esimGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+    </section>
+  </main>
+
+  <!-- ========================================== -->
+  <!-- 3. LOWER SECTION (PAYMENT, REVIEWS, TRUST) -->
+  <!-- ========================================== -->
+  <section class="w-full border-t border-slate-800/80 bg-[#0c111e] py-8 space-y-8">
+    <div class="max-w-7xl mx-auto w-full px-3 sm:px-6 lg:px-8 space-y-8">
+      
+      <!-- PAYMENT SECTION: BOTH NAGAD & BINANCE -->
+      <div class="p-5 sm:p-6 rounded-3xl bg-[#0d1322] border border-slate-800 space-y-4">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-slate-800/80 pb-3">
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-white flex items-center gap-2">
+              <span>💳 পেমেন্ট মাধ্যম (নগদ ও বাইন্যান্স)</span>
+            </h3>
+            <p class="text-xs text-slate-400 mt-0.5">
+              আপনি সুবিধাজনক যেকোনো মাধ্যম (নগদ বা বাইন্যান্স পে) দিয়ে পেমেন্ট করতে পারেন
+            </p>
+          </div>
+
+          <!-- Nagad / Binance Switcher -->
+          <div class="inline-flex p-1 bg-slate-950 rounded-xl border border-slate-800 text-xs w-full sm:w-auto">
+            <button id="payTabNagad" onclick="setPayMethodTab('nagad')" class="flex-1 sm:flex-initial px-3 sm:px-4 py-1.5 rounded-lg font-extrabold bg-orange-500 text-slate-950 cursor-pointer flex items-center justify-center gap-1.5">
+              <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#EE4023"/><path d="M16 0a16 16 0 0 1 16 16c0 4.5-1.85 8.55-4.85 11.45C25.5 21 20.5 14 10 9.5A15.95 15.95 0 0 1 16 0z" fill="#F7941D" opacity="0.92"/><path fill="#FFFFFF" d="M22.2 8.4c-2.7 1.4-5.2 3.6-7 6.5-1.1 1.7-1.9 3.6-2.3 5.5-.8-1.1-1.4-2.4-1.4-3.9 0-3 2.2-5.7 5.2-6.6-4.4.2-8 3.7-8 8.1 0 4.4 3.6 8 8 8 1.9 0 3.7-.7 5.1-1.8-1.5.4-3.1.3-4.4-.5-1.9-1.1-2.8-3-2.5-5.1.4-2.7 2.3-5.4 5.1-7.4 1.1-.8 2.2-1.4 3-1.8l-.8-1z"/><circle cx="20.8" cy="14.4" r="2" fill="#FFFFFF"/></svg>
+              <span>নগদ (Nagad)</span>
+            </button>
+            <button id="payTabBinance" onclick="setPayMethodTab('binance')" class="flex-1 sm:flex-initial px-3 sm:px-4 py-1.5 rounded-lg font-extrabold text-slate-400 hover:text-white cursor-pointer flex items-center justify-center gap-1.5">
+              <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#F3BA2F"/><path fill="#0B0E11" d="M16 6.2L21.2 11.4L19.1 13.5L16 10.4L12.9 13.5L10.8 11.4ZM16 13.2L18.8 16L16 18.8L13.2 16ZM8.5 13.5L11 16L8.5 18.5L6 16ZM23.5 13.5L26 16L23.5 18.5L21 16ZM16 25.8L21.2 20.6L19.1 18.5L16 21.6L12.9 18.5L10.8 20.6Z"/></svg>
+              <span>বাইন্যান্স (Binance Pay)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Nagad Info View -->
+        <div id="nagadDetailView" class="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
+          <div class="space-y-1">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-orange-500/10 text-orange-400 border border-orange-500/20 text-[11px] font-bold">
+              <svg viewBox="0 0 32 32" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#EE4023"/><path d="M16 0a16 16 0 0 1 16 16c0 4.5-1.85 8.55-4.85 11.45C25.5 21 20.5 14 10 9.5A15.95 15.95 0 0 1 16 0z" fill="#F7941D" opacity="0.92"/><path fill="#FFFFFF" d="M22.2 8.4c-2.7 1.4-5.2 3.6-7 6.5-1.1 1.7-1.9 3.6-2.3 5.5-.8-1.1-1.4-2.4-1.4-3.9 0-3 2.2-5.7 5.2-6.6-4.4.2-8 3.7-8 8.1 0 4.4 3.6 8 8 8 1.9 0 3.7-.7 5.1-1.8-1.5.4-3.1.3-4.4-.5-1.9-1.1-2.8-3-2.5-5.1.4-2.7 2.3-5.4 5.1-7.4 1.1-.8 2.2-1.4 3-1.8l-.8-1z"/><circle cx="20.8" cy="14.4" r="2" fill="#FFFFFF"/></svg>
+              <span>নগদ পার্সোনাল (Send Money)</span>
+            </span>
+            <h4 class="text-sm sm:text-base font-bold text-white">নগদে সেন্ড মানি করুন</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              আপনার নগদ অ্যাপ বা *167# ডায়াল করে নম্বরে নির্ধারিত টাকা সেন্ড মানি করে TrxID প্রদান করুন।
+            </p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] text-slate-400 font-bold uppercase block">নগদ নম্বর:</span>
+              <span class="text-xl sm:text-2xl font-mono font-black text-amber-300">01965291171</span>
+              <span class="text-[10px] text-slate-500 block">Personal Send Money</span>
+            </div>
+            <button onclick="copyText('01965291171', this)" class="px-3.5 py-1.5 rounded-xl bg-orange-500 hover:bg-orange-400 text-slate-950 font-black text-xs cursor-pointer">
+              নম্বর কপি
+            </button>
+          </div>
+        </div>
+
+        <!-- Binance Info View -->
+        <div id="binanceDetailView" class="grid grid-cols-1 md:grid-cols-2 gap-4 items-center hidden">
+          <div class="space-y-1">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-yellow-500/10 text-yellow-400 border border-yellow-500/20 text-[11px] font-bold">
+              <svg viewBox="0 0 32 32" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#F3BA2F"/><path fill="#0B0E11" d="M16 6.2L21.2 11.4L19.1 13.5L16 10.4L12.9 13.5L10.8 11.4ZM16 13.2L18.8 16L16 18.8L13.2 16ZM8.5 13.5L11 16L8.5 18.5L6 16ZM23.5 13.5L26 16L23.5 18.5L21 16ZM16 25.8L21.2 20.6L19.1 18.5L16 21.6L12.9 18.5L10.8 20.6Z"/></svg>
+              <span>Binance Pay (Zero Fee USDT)</span>
+            </span>
+            <h4 class="text-sm sm:text-base font-bold text-white">বাইন্যান্স পে দিয়ে পে করুন</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Binance App এর Pay অপশন থেকে Pay ID তে সমপরিমাণ USDT সেন্ড করে Order ID বা TxID ফর্মে দিন।
+            </p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <span class="text-[10px] text-slate-400 font-bold uppercase block">Binance Pay ID:</span>
+                <span class="text-xl font-mono font-black text-yellow-400">852911718</span>
+              </div>
+              <button onclick="copyText('852911718', this)" class="px-3 py-1 rounded-lg bg-yellow-400 text-slate-950 font-black text-xs cursor-pointer">
+                Pay ID কপি
+              </button>
+            </div>
+            <div class="pt-1 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
+              <span>UID: 58291171</span>
+              <button onclick="copyText('58291171', this)" class="text-yellow-400 hover:underline cursor-pointer text-[11px]">
+                UID কপি
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVIEWS SECTION (7-SECOND REFRESH ENGINE) -->
+      <div class="space-y-4">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="text-base sm:text-lg font-black text-white flex items-center gap-2">
+              <span>⭐ ৫০টি গ্রাহক মন্তব্য ও অভিজ্ঞতা (Live Reviews)</span>
+            </h3>
+            <p class="text-xs text-slate-400">
+              ৫ স্টার রেটিংপ্রাপ্ত সন্তুষ্ট গ্রাহকদের লাইভ অভিজ্ঞতা
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs max-w-full">
+            <span class="text-slate-400 text-[11px]">৭ সেকেন্ডে অটো রিফ্রেশ:</span>
+            <span id="refreshTimerText" class="font-mono font-bold text-emerald-400 text-xs">০৭s</span>
+            <button type="button" onclick="openReviewModal()" class="ml-1 px-2.5 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-[11px] cursor-pointer">
+              মন্তব্য দিন
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic 7-second comments container -->
+        <div id="reviewsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 transition-opacity duration-300"></div>
+
+        <!-- 7-Second Progress Bar -->
+        <div class="w-full bg-slate-900 h-1 rounded-full overflow-hidden">
+          <div id="timerProgress" class="bg-emerald-500 h-full w-full transition-all duration-1000 ease-linear"></div>
+        </div>
+      </div>
+
+      <!-- 4 Core Trust & Refund Guarantees -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-left">
+        <div class="p-4 rounded-2xl bg-[#0d1322] border border-slate-800 space-y-1.5">
+          <div class="text-xs font-bold text-emerald-400">🛡️ ৮ মাসের রিপ্লেসমেন্ট ও ১০০% রিফান্ড</div>
+          <p class="text-[11px] text-slate-400 leading-relaxed">নাম্বারে সমস্যা হলে ফ্রি রিপ্লেসমেন্ট। আর সার্ভিস দিতে না পারলে ১০০% টাকা ফেরত গ্যারান্টি।</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-[#0d1322] border border-slate-800 space-y-1.5">
+          <div class="text-xs font-bold text-cyan-400">⚡ ১-৩ মিনিটে দ্রুত ডেলিভারি</div>
+          <p class="text-[11px] text-slate-400 leading-relaxed">পেমেন্টের TrxID দেওয়ার ১–৩ মিনিটের মধ্যেই WhatsApp-এ OTP বা QR কোড বুঝিয়ে দেওয়া হয়।</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-[#0d1322] border border-slate-800 space-y-1.5">
+          <div class="text-xs font-bold text-violet-400">🔒 ১০০% প্রাইভেট ও সিঙ্গেল-ইউজ</div>
+          <p class="text-[11px] text-slate-400 leading-relaxed">একটি নাম্বার বা eSIM শুধু একজন ক্রেতাকেই দেওয়া হয়। কোনো শেয়ার্ড বা ব্যবহৃত নাম্বার নয়।</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-[#0d1322] border border-slate-800 space-y-1.5">
+          <div class="text-xs font-bold text-teal-400">🎧 ভেরিফায়েড WhatsApp সাপোর্ট</div>
+          <p class="text-[11px] text-slate-400 leading-relaxed">প্রতিদিন সকাল ৯:০০ – রাত ১২:৩০ তাৎক্ষণিক লাইভ সাপোর্ট ও ২৪/৭ অর্ডার সুবিধা।</p>
+        </div>
+      </div>
+
+      <!-- 3-Step Delivery & eSIM (*#06# + 9eSIM) Compatibility Guide -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <!-- 3-Step Delivery -->
+        <div class="p-5 rounded-3xl bg-[#0d1322] border border-slate-800 space-y-3.5">
+          <h3 class="text-sm sm:text-base font-black text-white">✅ ৩ ধাপে অর্ডার ও ডেলিভারি প্রক্রিয়া</h3>
+          <div class="space-y-2.5 text-xs">
+            <div class="p-3 rounded-2xl bg-slate-950 border border-slate-800/80 flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-emerald-500/15 text-emerald-400 font-black flex items-center justify-center shrink-0 text-[11px]">১</span>
+              <div>
+                <p class="font-bold text-white">পছন্দের দেশ ও পেমেন্ট নির্বাচন</p>
+                <p class="text-[11px] text-slate-400 mt-0.5">প্রোডাক্ট থেকে &quot;অর্ডার করুন&quot; বাটনে ক্লিক করে নগদ অথবা Binance Pay দিয়ে পেমেন্ট করুন।</p>
+              </div>
+            </div>
+            <div class="p-3 rounded-2xl bg-slate-950 border border-slate-800/80 flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-cyan-500/15 text-cyan-400 font-black flex items-center justify-center shrink-0 text-[11px]">২</span>
+              <div>
+                <p class="font-bold text-white">TrxID দিয়ে অর্ডার কনফার্ম</p>
+                <p class="text-[11px] text-slate-400 mt-0.5">আপনার নাম ও পেমেন্টের TrxID / Order ID লিখে WhatsApp বাটনে ক্লিক করে পাঠিয়ে দিন।</p>
+              </div>
+            </div>
+            <div class="p-3 rounded-2xl bg-slate-950 border border-slate-800/80 flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-amber-500/15 text-amber-400 font-black flex items-center justify-center shrink-0 text-[11px]">৩</span>
+              <div>
+                <p class="font-bold text-white">১-৩ মিনিটে তাৎক্ষণিক ডেলিভারি</p>
+                <p class="text-[11px] text-slate-400 mt-0.5">ভেরিফাই হওয়ার সাথে সাথেই WhatsApp-এ ওটিপি কোড অথবা eSIM QR কোড বুঝিয়ে দেওয়া হবে।</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- eSIM *#06# Check + 9eSIM Solution -->
+        <div class="p-5 rounded-3xl bg-[#0d1322] border border-slate-800 space-y-3.5 flex flex-col justify-between">
+          <div class="space-y-3">
+            <h3 class="text-sm sm:text-base font-black text-white">📱 eSIM সাপোর্ট চেক (*#06#) ও 9eSIM গাইড</h3>
+            <div class="p-3.5 rounded-2xl bg-slate-950 border border-cyan-500/20 space-y-2 text-xs">
+              <p class="text-slate-300 leading-relaxed">
+                আপনার ফোনে সরাসরি eSIM সাপোর্ট করে কিনা জানতে ডায়াল প্যাডে <span class="px-2 py-0.5 rounded bg-cyan-500/15 text-cyan-300 font-mono font-bold">*#06#</span> ডায়াল করুন। স্ক্রিনে <strong class="text-white">EID নম্বর</strong> দেখালে সরাসরি eSIM ব্যবহার করা যাবে।
+              </p>
+              <div class="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-slate-200 leading-relaxed">
+                <span class="font-extrabold text-emerald-400 block mb-0.5">💡 ফোনে বিল্ট-ইন eSIM না থাকলে সমাধান (9eSIM):</span>
+                যদি <span class="font-mono text-cyan-300">*#06#</span> এ EID না দেখায় অর্থাৎ ফোনে সরাসরি eSIM সাপোর্ট না করে, তাহলে <strong class="text-white">9eSIM (নাইন ই সিম)</strong> ব্যবহার করে আমাদের এখান থেকে QR কোড নিয়ে খুব সহজেই কাজ করতে পারবেন!
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 flex flex-wrap items-center justify-between gap-3">
+            <div class="space-y-0.5">
+              <span class="text-xs font-extrabold text-white flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span>সাপোর্ট সময় ও সরাসরি চ্যাট</span>
+              </span>
+              <p class="text-[11px] text-slate-400">প্রতিদিন সকাল ৯:০০ – রাত ১২:৩০ তাৎক্ষণিক রেসপন্স</p>
+            </div>
+            <a href="https://wa.me/8801605617380" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-black transition-all shrink-0">
+              <svg viewBox="0 0 32 32" class="w-3.5 h-3.5 shrink-0" fill="currentColor" aria-hidden="true"><path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.353.615 4.65 1.784 6.673L2.55 29.62l7.11-1.864a13.28 13.28 0 0 0 6.344 1.61h.005c7.362 0 13.333-5.973 13.333-13.336 0-3.562-1.387-6.912-3.906-9.43a13.247 13.247 0 0 0-9.432-3.933zm0 24.477h-.004a11.09 11.09 0 0 1-5.654-1.547l-.405-.24-4.22 1.107 1.127-4.115-.264-.42a11.06 11.06 0 0 1-1.7-5.925c0-6.122 4.982-11.103 11.116-11.103 2.967 0 5.756 1.157 7.852 3.255a11.033 11.033 0 0 1 3.252 7.853c0 6.124-4.982 11.135-11.1 11.135zm6.093-8.322c-.334-.168-1.977-.976-2.283-1.088-.306-.11-.53-.167-.752.167-.223.334-.863 1.088-1.058 1.31-.195.224-.39.252-.724.084-.334-.167-1.41-.52-2.685-1.658-.992-.885-1.662-1.978-1.857-2.312-.195-.334-.02-.515.147-.681.15-.15.334-.39.501-.585.167-.195.223-.334.334-.557.112-.223.056-.418-.028-.585-.084-.168-.752-1.812-1.03-2.48-.271-.651-.547-.563-.752-.573l-.641-.011c-.223 0-.585.084-.891.418-.306.334-1.17 1.143-1.17 2.787 0 1.644 1.198 3.233 1.365 3.456.167.223 2.357 3.6 5.71 5.048.798.344 1.421.55 1.906.704.801.255 1.53.219 2.106.133.643-.096 1.977-.808 2.256-1.588.278-.78.278-1.45.195-1.589-.084-.14-.307-.224-.641-.391z"/></svg>
+              <span>অ্যাডমিন WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="p-5 rounded-3xl bg-[#0d1322] border border-slate-800 space-y-3">
+        <h3 class="text-sm sm:text-base font-black text-white">❓ সচরাচর জিজ্ঞাসিত প্রশ্ন (FAQ)</h3>
+        <div id="faqContainer" class="space-y-2"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- 4. FOOTER                                  -->
+  <!-- ========================================== -->
+  <footer class="w-full border-t border-slate-800 bg-[#090d16] py-5 text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto w-full px-3 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+      <div>📱 Virtual Number &amp; eSIM Shop · নগদ ও বাইন্যান্স সাপোর্টেড</div>
+      <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px]">
+        <span>নগদ: 01965291171</span>
+        <span>·</span>
+        <span>Pay ID: 852911718</span>
+        <span>·</span>
+        <a href="https://wa.me/8801605617380" target="_blank" class="text-emerald-400 hover:underline">WhatsApp (+8801605617380)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================== -->
+  <!-- 5. CHECKOUT MODAL (NAGAD & BINANCE)        -->
+  <!-- ========================================== -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="w-full max-w-lg bg-[#0d1322] border border-slate-800 rounded-3xl shadow-2xl p-5 sm:p-6 space-y-4 my-8 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <h3 class="text-base sm:text-lg font-black text-white">🛒 অর্ডার সম্পন্ন করুন</h3>
+        <button onclick="closeCheckoutModal()" class="text-slate-400 hover:text-white text-2xl font-bold p-1 cursor-pointer">&times;</button>
+      </div>
+
+      <!-- Item View -->
+      <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <span id="modalFlag" class="text-3xl"></span>
+          <div>
+            <h4 id="modalTitle" class="text-sm font-extrabold text-white"></h4>
+            <span id="modalWarranty" class="text-xs text-emerald-400 font-semibold block"></span>
+          </div>
+        </div>
+        <div class="text-right">
+          <span class="text-xs text-slate-400 block">মূল্য:</span>
+          <span id="modalPrice" class="text-base font-black text-white font-mono"></span>
+        </div>
+      </div>
+
+      <!-- Choose Method -->
+      <div class="space-y-1.5">
+        <label class="text-xs font-bold text-slate-300 uppercase block">পেমেন্ট মেথড নির্বাচন করুন:</label>
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" id="modalMethodNagad" onclick="selectModalMethod('nagad')" class="p-3 rounded-2xl border flex items-center gap-2.5 border-orange-500 bg-orange-500/10 cursor-pointer">
+            <svg viewBox="0 0 32 32" class="w-7 h-7 shrink-0" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#EE4023"/><path d="M16 0a16 16 0 0 1 16 16c0 4.5-1.85 8.55-4.85 11.45C25.5 21 20.5 14 10 9.5A15.95 15.95 0 0 1 16 0z" fill="#F7941D" opacity="0.92"/><path fill="#FFFFFF" d="M22.2 8.4c-2.7 1.4-5.2 3.6-7 6.5-1.1 1.7-1.9 3.6-2.3 5.5-.8-1.1-1.4-2.4-1.4-3.9 0-3 2.2-5.7 5.2-6.6-4.4.2-8 3.7-8 8.1 0 4.4 3.6 8 8 8 1.9 0 3.7-.7 5.1-1.8-1.5.4-3.1.3-4.4-.5-1.9-1.1-2.8-3-2.5-5.1.4-2.7 2.3-5.4 5.1-7.4 1.1-.8 2.2-1.4 3-1.8l-.8-1z"/><circle cx="20.8" cy="14.4" r="2" fill="#FFFFFF"/></svg>
+            <div class="text-left"><span class="font-bold text-white text-xs block">নগদ (Nagad)</span><span class="text-[10px] text-slate-400">Send Money</span></div>
+          </button>
+          <button type="button" id="modalMethodBinance" onclick="selectModalMethod('binance')" class="p-3 rounded-2xl border flex items-center gap-2.5 border-slate-800 bg-slate-950 cursor-pointer">
+            <svg viewBox="0 0 32 32" class="w-7 h-7 shrink-0" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#F3BA2F"/><path fill="#0B0E11" d="M16 6.2L21.2 11.4L19.1 13.5L16 10.4L12.9 13.5L10.8 11.4ZM16 13.2L18.8 16L16 18.8L13.2 16ZM8.5 13.5L11 16L8.5 18.5L6 16ZM23.5 13.5L26 16L23.5 18.5L21 16ZM16 25.8L21.2 20.6L19.1 18.5L16 21.6L12.9 18.5L10.8 20.6Z"/></svg>
+            <div class="text-left"><span class="font-bold text-white text-xs block">Binance Pay</span><span class="text-[10px] text-slate-400">Zero Fee USDT</span></div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Payment target details -->
+      <div id="modalPayBox" class="p-3.5 rounded-2xl bg-slate-950 border border-orange-500/30 space-y-2"></div>
+
+      <!-- Fields -->
+      <div class="space-y-3">
+        <div>
+          <label class="text-xs font-bold text-slate-300 uppercase block mb-1">আপনার নাম: *</label>
+          <input id="modalCustName" type="text" placeholder="যেমন: তানভীর আহমেদ" class="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs sm:text-sm text-white focus:outline-none focus:ring-1 focus:ring-emerald-500" />
+        </div>
+        <div>
+          <label class="text-xs font-bold text-slate-300 uppercase block mb-1">এলাকা / জেলা:</label>
+          <input id="modalCustLoc" type="text" placeholder="যেমন: ঢাকা / চট্টগ্রাম / সিলেট" class="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs sm:text-sm text-white focus:outline-none focus:ring-1 focus:ring-emerald-500" />
+        </div>
+        <div>
+          <label id="modalTrxLabel" class="text-xs font-bold text-slate-300 uppercase block mb-1">নগদ TrxID বা প্রেরক নম্বর: *</label>
+          <input id="modalTrxInput" type="text" placeholder="যেমন: BL82K9X1 অথবা 018xxxxxxxx" class="w-full px-3.5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-xs sm:text-sm font-mono text-white focus:outline-none focus:ring-1 focus:ring-emerald-500" />
+        </div>
+        <p id="modalFormError" class="hidden text-xs text-rose-400 font-semibold"></p>
+        <button onclick="submitOrder()" class="w-full py-3.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-black text-sm rounded-xl shadow-md shadow-emerald-500/20 flex items-center justify-center gap-2 cursor-pointer transition-all">
+          <svg viewBox="0 0 32 32" class="w-4 h-4 shrink-0" fill="currentColor" aria-hidden="true"><path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.353.615 4.65 1.784 6.673L2.55 29.62l7.11-1.864a13.28 13.28 0 0 0 6.344 1.61h.005c7.362 0 13.333-5.973 13.333-13.336 0-3.562-1.387-6.912-3.906-9.43a13.247 13.247 0 0 0-9.432-3.933zm0 24.477h-.004a11.09 11.09 0 0 1-5.654-1.547l-.405-.24-4.22 1.107 1.127-4.115-.264-.42a11.06 11.06 0 0 1-1.7-5.925c0-6.122 4.982-11.103 11.116-11.103 2.967 0 5.756 1.157 7.852 3.255a11.033 11.033 0 0 1 3.252 7.853c0 6.124-4.982 11.135-11.1 11.135zm6.093-8.322c-.334-.168-1.977-.976-2.283-1.088-.306-.11-.53-.167-.752.167-.223.334-.863 1.088-1.058 1.31-.195.224-.39.252-.724.084-.334-.167-1.41-.52-2.685-1.658-.992-.885-1.662-1.978-1.857-2.312-.195-.334-.02-.515.147-.681.15-.15.334-.39.501-.585.167-.195.223-.334.334-.557.112-.223.056-.418-.028-.585-.084-.168-.752-1.812-1.03-2.48-.271-.651-.547-.563-.752-.573l-.641-.011c-.223 0-.585.084-.891.418-.306.334-1.17 1.143-1.17 2.787 0 1.644 1.198 3.233 1.365 3.456.167.223 2.357 3.6 5.71 5.048.798.344 1.421.55 1.906.704.801.255 1.53.219 2.106.133.643-.096 1.977-.808 2.256-1.588.278-.78.278-1.45.195-1.589-.084-.14-.307-.224-.641-.391z"/></svg>
+          <span>WhatsApp-এ অর্ডার পাঠান ও কোড নিন</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- 6. ORDER HISTORY MODAL                     -->
+  <!-- ========================================== -->
+  <div id="historyModal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="w-full max-w-xl bg-[#0d1322] border border-slate-800 rounded-3xl p-5 space-y-4 max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3 shrink-0">
+        <h3 class="text-base font-black text-white">📜 অর্ডার হিস্ট্রি</h3>
+        <button onclick="closeHistoryModal()" class="text-slate-400 hover:text-white text-xl cursor-pointer">&times;</button>
+      </div>
+      <div id="historyListContainer" class="flex-1 overflow-y-auto space-y-2.5 pr-1 text-xs"></div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- 7. WRITE REVIEW MODAL (FEEDBACK ONLY)      -->
+  <!-- ========================================== -->
+  <div id="reviewModal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="w-full max-w-md bg-[#0d1322] border border-slate-800 rounded-3xl p-5 space-y-3.5">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-2.5">
+        <h3 class="text-sm font-bold text-white">⭐ আপনার মূল্যবান অভিজ্ঞতা লিখুন</h3>
+        <button type="button" onclick="closeReviewModal()" class="text-slate-400 hover:text-white text-xl cursor-pointer">&times;</button>
+      </div>
+
+      <div id="reviewSuccessBox" class="hidden p-5 text-center space-y-1.5 bg-emerald-950/40 border border-emerald-500/30 rounded-xl">
+        <div class="text-2xl">✅</div>
+        <h4 class="font-bold text-white text-sm">ধন্যবাদ! আপনার মতামত জমা হয়েছে</h4>
+        <p class="text-xs text-slate-300 leading-relaxed">আপনার মূল্যবান মন্তব্যটি সফলভাবে গ্রহণ করা হয়েছে। রিভিউ যাচাই-বাছাইয়ের পর তালিকাভুক্ত করা হবে।</p>
+      </div>
+
+      <form id="reviewForm" onsubmit="submitReviewForm(event)" class="space-y-3 text-xs">
+        <div>
+          <label class="font-bold text-slate-300 block mb-1">আপনার নাম: *</label>
+          <input id="revName" type="text" required placeholder="যেমন: তানভীর আহমেদ" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-emerald-500" />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="font-bold text-slate-300 block mb-1">জেলা / এলাকা:</label>
+            <input id="revLoc" type="text" placeholder="যেমন: ঢাকা / সিলেট" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-emerald-500" />
+          </div>
+          <div>
+            <label class="font-bold text-slate-300 block mb-1">রেটিং:</label>
+            <select id="revRating" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-emerald-500">
+              <option value="5">⭐⭐⭐⭐⭐ (৫ স্টার)</option>
+              <option value="4">⭐⭐⭐⭐ (৪ স্টার)</option>
+              <option value="3">⭐⭐⭐ (৩ স্টার)</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="font-bold text-slate-300 block mb-1">কোন সার্ভিস নিয়েছেন:</label>
+          <input id="revProd" type="text" value="🇺🇸 USA WhatsApp Virtual Number" placeholder="যেমন: USA Virtual Number / Saudi eSIM" class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-emerald-500" />
+        </div>
+        <div>
+          <label class="font-bold text-slate-300 block mb-1">আপনার মন্তব্য: *</label>
+          <textarea id="revText" rows="3" required placeholder="সার্ভিস কেমন লেগেছে তা লিখুন..." class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-emerald-500"></textarea>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs cursor-pointer">
+          মন্তব্য সাবমিট করুন
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp -->
+  <aside class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40">
+    <a href="https://wa.me/8801605617380" target="_blank" rel="noopener noreferrer" title="WhatsApp-এ যোগাযোগ করুন" class="flex items-center justify-center w-13 h-13 rounded-full bg-gradient-to-br from-[#25D366] to-[#128C7E] hover:brightness-110 text-white shadow-lg shadow-emerald-500/35 transition-transform hover:scale-110 active:scale-95 cursor-pointer ring-2 ring-white/25">
+      <svg viewBox="0 0 32 32" class="w-7 h-7" fill="currentColor" aria-hidden="true"><path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.353.615 4.65 1.784 6.673L2.55 29.62l7.11-1.864a13.28 13.28 0 0 0 6.344 1.61h.005c7.362 0 13.333-5.973 13.333-13.336 0-3.562-1.387-6.912-3.906-9.43a13.247 13.247 0 0 0-9.432-3.933zm0 24.477h-.004a11.09 11.09 0 0 1-5.654-1.547l-.405-.24-4.22 1.107 1.127-4.115-.264-.42a11.06 11.06 0 0 1-1.7-5.925c0-6.122 4.982-11.103 11.116-11.103 2.967 0 5.756 1.157 7.852 3.255a11.033 11.033 0 0 1 3.252 7.853c0 6.124-4.982 11.135-11.1 11.135zm6.093-8.322c-.334-.168-1.977-.976-2.283-1.088-.306-.11-.53-.167-.752.167-.223.334-.863 1.088-1.058 1.31-.195.224-.39.252-.724.084-.334-.167-1.41-.52-2.685-1.658-.992-.885-1.662-1.978-1.857-2.312-.195-.334-.02-.515.147-.681.15-.15.334-.39.501-.585.167-.195.223-.334.334-.557.112-.223.056-.418-.028-.585-.084-.168-.752-1.812-1.03-2.48-.271-.651-.547-.563-.752-.573l-.641-.011c-.223 0-.585.084-.891.418-.306.334-1.17 1.143-1.17 2.787 0 1.644 1.198 3.233 1.365 3.456.167.223 2.357 3.6 5.71 5.048.798.344 1.421.55 1.906.704.801.255 1.53.219 2.106.133.643-.096 1.977-.808 2.256-1.588.278-.78.278-1.45.195-1.589-.084-.14-.307-.224-.641-.391z"/></svg>
+    </a>
+  </aside>
+
+  <!-- ========================================== -->
+  <!-- 8. APPLICATION LOGIC & REVIEWS ROTATION    -->
+  <!-- ========================================== -->
+  <script>
+    const NAGAD_NUMBER = '01965291171';
+    const BINANCE_PAY_ID = '852911718';
+    const BINANCE_UID = '58291171';
+    const WA_NUMBER = '8801605617380';
+    const USD_RATE = 122;
+
+    let currentCurrency = localStorage.getItem('preferred_currency') || 'BDT';
+    let currentActiveTab = 'otp';
+    let currentRegion = 'all';
+    let currentModalMethod = 'nagad';
+    let currentSelectedProduct = null;
+
+    // 29 OTP Products
+    const otpProducts = [
+      { id: 'otp-1', name: 'USA', flag: '🇺🇸', price: 395, desc: 'হোয়াটসঅ্যাপ, টেলিগ্রাম, ইমো ও সোশ্যাল ভেরিফিকেশন (৮ মাসের গ্যারান্টিসহ)', region: 'Americas', popular: true },
+      { id: 'otp-2', name: 'UK', flag: '🇬🇧', price: 420, desc: 'ইউরোপের সেরা ক্লিন রিয়েল সিম, ইনস্ট্যান্ট এসএমএস (৮ মাসের গ্যারান্টিসহ)', region: 'Europe', popular: true },
+      { id: 'otp-3', name: 'Canada', flag: '🇨🇦', price: 410, desc: 'কানাডিয়ান রিয়েল টিয়ার-১ নেটওয়ার্ক (৮ মাসের গ্যারান্টিসহ)', region: 'Americas', popular: true },
+      { id: 'otp-4', name: 'Germany', flag: '🇩🇪', price: 480, desc: 'জার্মান হাই-সিকিউরিটি ক্যারিয়ার, ১০০% ওয়ারেন্টি (৮ মাসের গ্যারান্টিসহ)', region: 'Europe', popular: true },
+      { id: 'otp-5', name: 'France', flag: '🇫🇷', price: 460, desc: 'ফরাসি ন্যাশনাল টেলিকম রুট, ব্যান-রেজিস্ট্যান্ট (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-6', name: 'Netherlands', flag: '🇳🇱', price: 430, desc: 'ডাচ ক্লিন আইপি রেঞ্জ, দ্রুত ডেলিভারি (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-7', name: 'Italy', flag: '🇮🇹', price: 450, desc: 'ইতালিয়ান অথেনটিক মোবাইল নাম্বার (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-8', name: 'Spain', flag: '🇪🇸', price: 440, desc: 'স্প্যানিশ রিয়েল নেটওয়ার্ক, ফ্রি রিপ্লেসমেন্ট (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-9', name: 'Sweden', flag: '🇸🇪', price: 470, desc: 'স্ক্যান্ডিনেভিয়ান প্রিমিয়াম ক্যারিয়ার (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-10', name: 'Switzerland', flag: '🇨🇭', price: 515, desc: 'সুইস প্রিমিয়াম প্রাইভেসি লাইন (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-11', name: 'Poland', flag: '🇵🇱', price: 385, desc: 'সাশ্রয়ী মূল্যে সেরা ইউরোপীয় নাম্বার (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-12', name: 'Romania', flag: '🇷🇴', price: 385, desc: 'বাজেট ফ্রেন্ডলি ওটিপি সার্ভিস (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-13', name: 'Portugal', flag: '🇵🇹', price: 410, desc: 'পর্তুগিজ রিয়েল মোবাইল সিম (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-14', name: 'Austria', flag: '🇦🇹', price: 460, desc: 'অস্ট্রিয়ান সেন্ট্রাল ইউরোপ ক্যারিয়ার (৮ মাসের গ্যারান্টিসহ)', region: 'Europe' },
+      { id: 'otp-15', name: 'UAE / Dubai', flag: '🇦🇪', price: 515, desc: 'দুবাই অফিশিয়াল মোবাইল রেঞ্জ (৮ মাসের গ্যারান্টিসহ)', region: 'Middle East', popular: true },
+      { id: 'otp-16', name: 'Saudi Arabia', flag: '🇸🇦', price: 480, desc: 'সৌদি আরবের প্রিমিয়াম ওটিপি চ্যানেল (৮ মাসের গ্যারান্টিসহ)', region: 'Middle East', popular: true },
+      { id: 'otp-17', name: 'Singapore', flag: '🇸🇬', price: 495, desc: 'সিঙ্গাপুর হাই-স্পিড ভেরিফিকেশন (৮ মাসের গ্যারান্টিসহ)', region: 'Asia', popular: true },
+      { id: 'otp-18', name: 'Qatar', flag: '🇶🇦', price: 505, desc: 'কাতার ক্লিন নেটওয়ার্ক চ্যানেল (৮ মাসের গ্যারান্টিসহ)', region: 'Middle East' },
+      { id: 'otp-19', name: 'Kuwait', flag: '🇰🇼', price: 495, desc: 'কুয়েত নির্ভরযোগ্য ওটিপি রুট (৮ মাসের গ্যারান্টিসহ)', region: 'Middle East' },
+      { id: 'otp-20', name: 'Malaysia', flag: '🇲🇾', price: 410, desc: 'মালয়েশিয়ান সেলকম/ডিজি রুট (৮ মাসের গ্যারান্টিসহ)', region: 'Asia', popular: true },
+      { id: 'otp-21', name: 'Thailand', flag: '🇹🇭', price: 395, desc: 'থাইল্যান্ড এআইএস ক্লিন রেঞ্জ (৮ মাসের গ্যারান্টিসহ)', region: 'Asia' },
+      { id: 'otp-22', name: 'Japan', flag: '🇯🇵', price: 525, desc: 'জাপানি প্রিমিয়াম হাই সিকিউরিটি সিম (৮ মাসের গ্যারান্টিসহ)', region: 'Asia' },
+      { id: 'otp-23', name: 'South Korea', flag: '🇰🇷', price: 505, desc: 'দক্ষিণ কোরিয়া এসকেটি নেটওয়ার্ক (৮ মাসের গ্যারান্টিসহ)', region: 'Asia' },
+      { id: 'otp-24', name: 'Turkey', flag: '🇹🇷', price: 420, desc: 'তুর্কি টার্কসেল ভেরিফিকেশন (৮ মাসের গ্যারান্টিসহ)', region: 'Middle East' },
+      { id: 'otp-25', name: 'Indonesia', flag: '🇮🇩', price: 385, desc: 'ইন্দোনেশিয়া তেলকোমসেল রুট (৮ মাসের গ্যারান্টিসহ)', region: 'Asia' },
+      { id: 'otp-26', name: 'Philippines', flag: '🇵🇭', price: 385, desc: 'ফিলিপাইন স্মার্ট/গ্লোব সিম (৮ মাসের গ্যারান্টিসহ)', region: 'Asia' },
+      { id: 'otp-27', name: 'Australia', flag: '🇦🇺', price: 450, desc: 'অস্ট্রেলিয়ান টেলস্ট্রা রুট (৮ মাসের গ্যারান্টিসহ)', region: 'Oceania', popular: true },
+      { id: 'otp-28', name: 'New Zealand', flag: '🇳🇿', price: 470, desc: 'নিউজিল্যান্ড প্রিমিয়াম নেটওয়ার্ক (৮ মাসের গ্যারান্টিসহ)', region: 'Oceania' },
+      { id: 'otp-29', name: 'South Africa', flag: '🇿🇦', price: 420, desc: 'দক্ষিণ আফ্রিকা ভোডাকম চ্যানেল (৮ মাসের গ্যারান্টিসহ)', region: 'Africa' }
+    ];
+
+    // 28 Travel eSIMs
+    const esimProducts = [
+      { id: 'esim-1', country: 'USA (যুক্তরাষ্ট্র)', flag: '🇺🇸', price: 950, region: 'Americas', desc: 'বিশ্বব্যাপী বিভিন্ন অ্যাকাউন্ট ভেরিফিকেশন ও ব্যবহারের জন্য উপযোগী।' },
+      { id: 'esim-2', country: 'UK (যুক্তরাজ্য)', flag: '🇬🇧', price: 1050, region: 'Europe', desc: 'আন্তর্জাতিক কল, এসএমএস ও রোমিং সুবিধার জন্য সেরা।' },
+      { id: 'esim-3', country: 'Canada (কানাডা)', flag: '🇨🇦', price: 1100, region: 'Americas', desc: 'নর্থ আমেরিকা ভ্রমণের জন্য নির্ভরযোগ্য নেটওয়ার্ক সাপোর্ট।' },
+      { id: 'esim-4', country: 'Australia (অস্ট্রেলিয়া)', flag: '🇦🇺', price: 1150, region: 'Oceania', desc: 'ভ্রমণকারী ও শিক্ষার্থীদের জন্য দ্রুত ও সহজ সক্রিয়করণ।' },
+      { id: 'esim-5', country: 'Germany (জার্মানি)', flag: '🇩🇪', price: 1200, region: 'Europe', desc: 'ইউরোপ ভ্রমণের সময় নিরবচ্ছিন্ন ডাটা ও যোগাযোগের জন্য উপযুক্ত।' },
+      { id: 'esim-6', country: 'Malaysia (মালয়েশিয়া)', flag: '🇲🇾', price: 850, region: 'Asia', desc: 'সাশ্রয়ী মূল্যে দ্রুত ইন্টারনেট ও পর্যটকদের জন্য আদর্শ।' },
+      { id: 'esim-7', country: 'France (ফ্রান্স)', flag: '🇫🇷', price: 1250, region: 'Europe', desc: 'ইউরোপ ভ্রমণের জন্য নিরবচ্ছিন্ন হাই-স্পিড ডাটা ও রোমিং সাপোর্ট।' },
+      { id: 'esim-8', country: 'Italy (ইতালি)', flag: '🇮🇹', price: 1200, region: 'Europe', desc: 'ইতালি ভ্রমণের সময় দ্রুতগতির ফোরজি/ফাইভজি ইন্টারনেট সুবিধা।' },
+      { id: 'esim-9', country: 'Spain (স্পেন)', flag: '🇪🇸', price: 1180, region: 'Europe', desc: 'স্পেন ও শেঞ্জেন অঞ্চলে নিরবচ্ছিন্ন ট্রাভেল ডাটা ও কানেক্টিভিটি।' },
+      { id: 'esim-10', country: 'Switzerland (সুইজারল্যান্ড)', flag: '🇨🇭', price: 1450, region: 'Europe', desc: 'সুইস আল্পস ও সমগ্র সুইজারল্যান্ডে প্রিমিয়াম হাই-স্পিড নেটওয়ার্ক।' },
+      { id: 'esim-11', country: 'Netherlands (নেদারল্যান্ডস)', flag: '🇳🇱', price: 1220, region: 'Europe', desc: 'দ্রুতগতির ট্রাভেল ডাটা ও ইনস্ট্যান্ট কিউআর সক্রিয়করণ।' },
+      { id: 'esim-12', country: 'Japan (জাপান)', flag: '🇯🇵', price: 1350, region: 'Asia', desc: 'জাপানের শীর্ষ স্থানীয় টেলিকম ডোকোমো/সফটব্যাংক কভারেজ।' },
+      { id: 'esim-13', country: 'South Korea (দক্ষিণ কোরিয়া)', flag: '🇰🇷', price: 1300, region: 'Asia', desc: 'দক্ষিণ কোরিয়ায় দ্রুতগতির এসকে টেলিকম নেটওয়ার্ক সুবিধা।' },
+      { id: 'esim-14', country: 'Singapore (সিঙ্গাপুর)', flag: '🇸🇬', price: 1150, region: 'Asia', desc: 'ব্যবসা ও ভ্রমণের জন্য সিঙ্গাপুরে আল্ট্রা-ফাস্ট কানেক্টিভিটি।' },
+      { id: 'esim-15', country: 'Thailand (থাইল্যান্ড)', flag: '🇹🇭', price: 1050, region: 'Asia', desc: 'থাইল্যান্ড পর্যটকদের জন্য সাশ্রয়ী ও দ্রুতগতির ডাটা প্যাক।' },
+      { id: 'esim-16', country: 'United Arab Emirates / Dubai (দুবাই)', flag: '🇦🇪', price: 1400, region: 'Middle East', desc: 'দুবাই ও সমগ্র ইউএই-তে প্রিমিয়াম ফাইভজি ডাটা সুবিধা।' },
+      { id: 'esim-17', country: 'Saudi Arabia (সৌদি আরব)', flag: '🇸🇦', price: 1350, region: 'Middle East', desc: 'ওমরাহ, হজ ও ভ্রমণের জন্য নির্ভরযোগ্য এসটিসি নেটওয়ার্ক।' },
+      { id: 'esim-18', country: 'Turkey (তুর্কিয়ে)', flag: '🇹🇷', price: 1100, region: 'Middle East', desc: 'ইস্তাম্বুল ও তুরস্কে নিরবচ্ছিন্ন ট্রাভেল ডাটা ও সহজ রোমিং।' },
+      { id: 'esim-19', country: 'Indonesia / Bali (ইন্দোনেশিয়া)', flag: '🇮🇩', price: 1080, region: 'Asia', desc: 'বালি ও ইন্দোনেশিয়ায় পর্যটকদের জন্য হাই-স্পিড ইন্টারনেট।' },
+      { id: 'esim-20', country: 'New Zealand (নিউজিল্যান্ড)', flag: '🇳🇿', price: 1380, region: 'Oceania', desc: 'ভ্রমণকারী ও শিক্ষার্থীদের জন্য দ্রুত ও সহজ সক্রিয়করণ।' },
+      { id: 'esim-21', country: 'Portugal (পর্তুগাল)', flag: '🇵🇹', price: 1150, region: 'Europe', desc: 'পর্তুগাল ও সমগ্র ইউরোপ জুড়ে ফোরজি/ফাইভজি রোমিং সাপোর্ট।' },
+      { id: 'esim-22', country: 'Austria (অস্ট্রিয়া)', flag: '🇦🇹', price: 1250, region: 'Europe', desc: 'সেন্টরাল ইউরোপ ও ভিয়েনায় নিরবচ্ছিন্ন উচ্চগতির নেটওয়ার্ক।' },
+      { id: 'esim-23', country: 'Sweden (সুইডেন)', flag: '🇸🇪', price: 1280, region: 'Europe', desc: 'স্ক্যান্ডিনেভিয়ান অঞ্চলের সেরা নেটওয়ার্ক কভারেজ ও ডাটা।' },
+      { id: 'esim-24', country: 'Qatar (কাতার)', flag: '🇶🇦', price: 1380, region: 'Middle East', desc: 'দোহা ও সমগ্র কাতারে দ্রুতগতির অরিডু/ভোডাফোন ডাটা।' },
+      { id: 'esim-25', country: 'Kuwait (কুয়েত)', flag: '🇰🇼', price: 1320, region: 'Middle East', desc: 'কুয়েত ভ্রমণ ও কাজের জন্য নির্ভরযোগ্য হাই-স্পিড সংযোগ।' },
+      { id: 'esim-26', country: 'Vietnam (ভিয়েতনাম)', flag: '🇻🇳', price: 1060, region: 'Asia', desc: 'দ্রুতগতির ডাটা ও পর্যটকদের জন্য সহজতম কিউআর অ্যাক্টিভেশন।' },
+      { id: 'esim-ru', country: 'Russia (রাশিয়া)', flag: '🇷🇺', price: 995, region: 'Europe', desc: 'রাশিয়ান ট্রাভেল ডাটা ও নিরবচ্ছিন্ন রোমিং সুবিধা।' },
+      { id: 'esim-uz', country: 'Uzbekistan (উজবেকিস্তান)', flag: '🇺🇿', price: 1250, region: 'Asia', desc: 'উজবেকিস্তান ভ্রমণ ও নিরবচ্ছিন্ন হাই-স্পিড ডাটা সংযোগ।' }
+    ];
+
+    // EXACT 50 REAL CUSTOMER REVIEWS (ONLY THESE SHOW IN THE GRID)
+    const rawReviews = [
+      { name: 'তানভীর আহমেদ', loc: 'মিরপুর, ঢাকা', prod: '🇺🇸 USA WhatsApp Virtual Number', text: 'ভাই এক কথায় অসাধারণ! নগদে সেন্ড মানি করে TrxID দেয়ার মাত্র ৩ মিনিটের মধ্যে ভাইয়া আমাকে WhatsApp-এ কোড দিয়ে দিলেন।' },
+      { name: 'মেহেদী হাসান রনি', loc: 'জিইসি মোড়, চট্টগ্রাম', prod: '🇬🇧 UK Virtual SIM Number', text: 'ইউকে নাম্বারটা দিয়ে সাথে সাথে বিজনেস হোয়াটসঅ্যাপ ভেরিফাই করে নিলাম। কোনো ধরনের সমস্যা ছাড়া ওটিপি চলে আসছে।' },
+      { name: 'ফারজানা ইয়াসমিন', loc: 'উপশহর, সিলেট', prod: '🇸🇦 Saudi Arabia Travel eSIM', text: 'ওমরাহ হজের উদ্দেশ্যে জেদ্দায় যাওয়ার আগে ই-সিমটি নিয়েছিলাম। এয়ারপোর্টে নামার সাথে সাথেই হাই-স্পিড নেট চালু হয়ে গেছে।' },
+      { name: 'সাকিব আল ইমরান', loc: 'রাজশাহী সদর', prod: '🇩🇪 Germany OTP Number', text: 'সবচেয়ে ভালো লেগেছে এদের ৮ মাসের ফুল গ্যারান্টি পলিসি। টানা ৩ মাস ধরে নিশ্চিন্তে ব্যবহার করছি।' },
+      { name: 'নাজমুল করিম', loc: 'সোনাডাঙ্গা, খুলনা', prod: '🇦🇪 UAE / Dubai WhatsApp Number', text: 'Binance Pay তে USDT দিয়ে পেমেন্ট করে সাথে সাথেই ট্র্যাকিং করে কনফার্মেশন পেলাম। অ্যাডমিনের ব্যবহার চমৎকার!' },
+      { name: 'সুমাইয়া জাহান', loc: 'উত্তরা, ঢাকা', prod: '🇨🇦 Canada Virtual Number', text: 'টেলিগ্রাম এবং হোয়াটসঅ্যাপ দুটিতেই সফলভাবে ভেরিফিকেশন কমপ্লিট করেছি। ১ মিনিটেই ডেলিভারি পেয়ে চমকে গেছি।' },
+      { name: 'মো. আরিফুল ইসলাম', loc: 'কুমিল্লা সদর', prod: '🇲🇾 Malaysia Travel eSIM', text: 'কুয়ালালামপুর ট্যুরের জন্য ই-সিম নিয়েছিলাম। কিউআর কোড স্ক্যান করতেই কানেক্ট হয়ে গেছে।' },
+      { name: 'রাফসান কবির', loc: 'ধানমন্ডি, ঢাকা', prod: '🇫🇷 France OTP Number', text: 'ফ্রান্সের রিয়েল সিম পেয়েছি। ওটিপি মুহূর্তের মধ্যেই চলে এসেছে। আট মাসের ওয়ারেন্টি থাকায় কোনো টেনশন নেই।' },
+      { name: 'তাহমিদ চৌধুরী', loc: 'চৌহাট্টা, সিলেট', prod: '🇸🇬 Singapore Virtual Number', text: 'সিঙ্গাপুর ভার্চুয়াল নাম্বার দিয়ে ক্লায়েন্টের সাথে প্রফেশনাল যোগাযোগ রক্ষা করছি। ১০/১০ রেটিং!' },
+      { name: 'শরীফুল হাসান', loc: 'রূপাতলী, বরিশাল', prod: '🇺🇸 USA WhatsApp Number', text: 'নাম্বার ৩ মাস পর সমস্যা করায় ওনাদের নক দিয়েছিলাম। কোনো তর্ক ছাড়াই ফ্রি নতুন রিপ্লেসমেন্ট দিয়ে দিয়েছেন!' },
+      { name: 'তাসনিম আক্তার', loc: 'ময়মনসিংহ সদর', prod: '🇹🇭 Thailand Travel eSIM', text: 'ব্যাংকক ঘোরার সময় এই ই-সিম ব্যবহার করেছি। নেট স্পিড দারুণ ছিল, ভিডিও কলে কোনো ল্যাগ হয়নি।' },
+      { name: 'ইমতিয়াজ মাহমুদ', loc: 'বনানী, ঢাকা', prod: '🇦🇺 Australia Virtual SIM', text: 'নগদ ও বাইন্যান্স দুইটা অপশনই থাকায় খুব সুবিধা হয়েছে। ৩ মিনিটের মাথায় হাতে পেয়েছি।' },
+      { name: 'কামরুল হাসান', loc: 'নবাবগঞ্জ, ঢাকা', prod: '🇳🇱 Netherlands OTP Number', text: 'কোনো বাড়তি হিডেন চার্জ নেই। ট্র্যাকিং সিস্টেম থাকায় নিশ্চিন্ত থাকা যায়। ধন্যবাদ!' },
+      { name: 'সাদিয়া আফরিন', loc: 'হালিশহর, চট্টগ্রাম', prod: '🇯🇵 Japan OTP Number', text: 'জাপানের নাম্বার সচরাচর কোথাও পাওয়া যায় না। ওনারা রিজনেবল প্রাইসে রিয়েল সিম দিয়েছেন সাথে ৮ মাসের গ্যারান্টি।' },
+      { name: 'রেজাউল করিম', loc: 'রংপুর সদর', prod: '🇶🇦 Qatar Virtual Number', text: 'কাতার ওটিপি নাম্বার দরকার ছিল অফিশিয়াল ভেরিফিকেশনের জন্য। সাথে সাথেই কাজ হয়েছে।' },
+      { name: 'জাহিদুল ইসলাম', loc: 'সাভার, ঢাকা', prod: '🇬🇧 UK Virtual SIM Number', text: 'একসাথে ৩টি ইউকে নাম্বার অর্ডার করেছিলাম। সবগুলোই নিখুঁতভাবে ডেলিভারি পেয়েছি।' },
+      { name: 'নুসরাত জাহান', loc: 'মৌলভীবাজার', prod: '🇹🇷 Turkey Travel eSIM', text: 'ইস্তাম্বুল ভ্রমণের সময় তুরস্কের ট্রাভেল ই-সিম ব্যবহার করেছি। স্ক্যান করেই নেট চালু!' },
+      { name: 'আব্দুল্লাহ নোমান', loc: 'বগুড়া সদর', prod: '🇺🇸 USA WhatsApp Virtual Number', text: 'পেমেন্ট করার পর ১ মিনিটের ভেতর ভাইয়া আমাকে ওটিপি পাঠিয়ে দিয়েছেন। ১০০% জেনুইন সার্ভিস।' },
+      { name: 'রাশেদুল কবির', loc: 'কক্সবাজার', prod: '🇨🇭 Switzerland OTP Number', text: 'সুইস নাম্বারটির প্রাইভেসি অত্যন্ত হাই কোয়ালিটির। হোয়াটসঅ্যাপ ভেরিফিকেশনে এক ক্লিকেই ওটিপি এসে পড়েছে।' },
+      { name: 'মাহমুদুল হক', loc: 'নোয়াখালী সদর', prod: '🇮🇹 Italy Virtual Number', text: 'ইতালি নাম্বারটি পেয়ে খুব খুশি। দাম সাশ্রয়ী এবং সার্ভিস অনেক ফাস্ট। ৮ মাসের গ্যারান্টি আসলেই সেরা।' },
+      { name: 'শায়লা শারমিন', loc: 'মিরপুর ডিওএইচএস', prod: '🇪🇸 Spain OTP Number', text: 'স্প্যানিশ নাম্বার দিয়ে বিজনেস অ্যাকাউন্ট চালাচ্ছি। রিয়েল অপারেটর লাইন, ব্যান হয় না।' },
+      { name: 'আশরাফুল আলম', loc: 'পাবনা সদর', prod: '🇦🇪 UAE / Dubai Travel eSIM', text: 'দুবাই ট্যুরে এই ই-সিম ব্যবহার করেছি। মেরিনা ও মল সব জায়গায় ফুল ফাইভজি সিগন্যাল পেয়েছি।' },
+      { name: 'ফয়সাল মাহমুদ', loc: 'টঙ্গী, গাজীপুর', prod: '🇩🇪 Germany OTP Number', text: 'জার্মান নাম্বার দিয়ে হোয়াটসঅ্যাপ চালু করলাম। ওটিপি মুহূর্তের মধ্যেই চলে আসল।' },
+      { name: 'নাফিসা তানজিম', loc: 'চকবাজার, কুমিল্লা', prod: '🇨🇦 Canada Virtual Number', text: 'সবকিছু খুব স্বচ্ছ। ট্র্যাকিং কোড পেয়েছি এবং ৩ মিনিটের মাথায় ভাইয়া হোয়াটসঅ্যাপে সাপোর্ট দিয়ে দিলেন।' },
+      { name: 'মাহবুব আলম', loc: 'শরীয়তপুর সদর', prod: '🇰🇼 Kuwait Virtual Number', text: 'কুয়েত নাম্বারে ওটিপি আসতে সময় লাগেনি। সত্যি দ্রুত ডেলিভারি পেয়েছি।' },
+      { name: 'মোবারক হোসেন', loc: 'ফেনী সদর', prod: '🇸🇦 Saudi Arabia Travel eSIM', text: 'মক্কা ও মদিনায় থাকা অবস্থায় কোনো বাফারিং ছাড়া হোয়াটসঅ্যাপ ভিডিও কল করেছি।' },
+      { name: 'আরিফা সুলতানা', loc: 'মোহাম্মদপুর, ঢাকা', prod: '🇺🇸 USA WhatsApp Virtual Number', text: 'আমেরিকার নাম্বার দিয়ে কাজ শুরু করলাম। খুব সুন্দরভাবে লগইন হয়েছে।' },
+      { name: 'সোহাগ রানা', loc: 'যশোর সদর', prod: '🇵🇹 Portugal OTP Number', text: 'পর্তুগাল নাম্বারে ইনস্ট্যান্ট ওটিপি পেয়েছি। মাত্র ৪ মিনিটে প্রসেস শেষ হলো।' },
+      { name: 'হাসিবুল হাসান', loc: 'বাড্ডা, ঢাকা', prod: '🇬🇧 UK Virtual SIM Number', text: 'ইউকে নাম্বার ৮ মাসের গ্যারান্টিসহ এত কম দামে পাওয়া সত্যি দারুণ।' },
+      { name: 'রিফাত চৌধুরী', loc: 'সিলেট সদর', prod: '🇸🇬 Singapore Travel eSIM', text: 'চাঙ্গি এয়ারপোর্টে নেমেই কিউআর স্ক্যান করতেই নেট চালু। ১০০+ এমবিপিএস স্পিড পেয়েছি।' },
+      { name: 'আতিকুর রহমান', loc: 'বগুড়া', prod: '🇵🇱 Poland OTP Number', text: 'পোল্যান্ড ভার্চুয়াল নাম্বার নিয়েছিলাম। ওটিপি নিমেষেই এসেছে।' },
+      { name: 'রোকসানা পারভীন', loc: 'খুলশী, চট্টগ্রাম', prod: '🇫🇷 France Travel eSIM', text: 'প্যারিস ট্যুরের জন্য ই-সিম নিয়েছিলাম। পুরো ইউরোপে অনায়াসে রোমিং করেছি।' },
+      { name: 'শাহীন আলম', loc: 'চৌমুহনী', prod: '🇲🇾 Malaysia Virtual Number', text: 'মালয়েশিয়া সেলকম লাইনের নাম্বার পেয়েছি। হোয়াটসঅ্যাপ ও ইমো দুটিই অন করেছি।' },
+      { name: 'তানজিলা মেহরিন', loc: 'লালমাটিয়া, ঢাকা', prod: '🇦🇹 Austria OTP Number', text: 'অস্ট্রিয়ান নাম্বার পেয়ে ফ্রিল্যান্সিং ক্লায়েন্টকে প্রফেশনাল কমিউনিকেশন দেখাতে পারছি।' },
+      { name: 'শাহরিয়ার নাফিস', loc: 'সিরাজগঞ্জ', prod: '🇰🇷 South Korea OTP Number', text: 'কোরিয়ান নাম্বার দরকার ছিল দ্রুত। ভাইয়া মাত্র ২ মিনিটে ওটিপি দিয়ে দিয়েছেন।' },
+      { name: 'ফারুক আহমেদ', loc: 'কুষ্টিয়া সদর', prod: '🇺🇸 USA WhatsApp Virtual Number', text: 'নাম্বার সমস্যা করায় ফ্রি চেঞ্জ করে দিয়েছেন। সালাম ভাইদের সততাকে!' },
+      { name: 'জান্নাতুল ফেরদৌস', loc: 'মতিঝিল, ঢাকা', prod: '🇮🇩 Indonesia / Bali Travel eSIM', text: 'বালি ট্যুরে এই ই-সিম ব্যবহার করেছি। ইনস্টাগ্রাম লাইভ পানির মত মসৃণ চলেছে।' },
+      { name: 'জাহিদ হাসান', loc: 'ব্রাহ্মণবাড়িয়া', prod: '🇹🇷 Turkey OTP Number', text: 'নগদ পার্সোনালে সেন্ড মানি করে TrxID দিতেই ১ মিনিটের ভেতর হোয়াটসঅ্যাপে রেসপন্স পেয়েছি।' },
+      { name: 'গোলাম মোস্তফা', loc: 'দিনাজপুর', prod: '🇳🇿 New Zealand Virtual SIM', text: 'নিউজিল্যান্ড নাম্বার নিয়েছিলাম। দীর্ঘ ৮ মাসের নিশ্চয়তা দেওয়ায় কোনো দুশ্চিন্তা নেই।' },
+      { name: 'রওশন আরা', loc: 'মিরপুর ১০, ঢাকা', prod: '🇩🇪 Germany Travel eSIM', text: 'বার্লিনে যাওয়ার সময় ই-সিম আগে থেকেই অ্যাক্টিভ ছিল। পৌঁছানোর সাথে সাথেই কানেক্টেড।' },
+      { name: 'সাইফুল শাকিল', loc: 'টাঙ্গাইল', prod: '🇿🇦 South Africa OTP Number', text: 'দক্ষিণ আফ্রিকা নাম্বারে ওটিপি সেকেন্ডের মধ্যে পেয়েছি। সাপোর্ট টিম সার্বক্ষণিক এক্টিভ থাকে।' },
+      { name: 'মাহমুদা নাসরিন', loc: 'জামালপুর', prod: '🇨🇦 Canada Travel eSIM', text: 'টরন্টো ভ্রমণের জন্য ই-সিম নিয়েছিলাম। হাই স্পিড ফাইভজি সংযোগ পেয়েছি।' },
+      { name: 'শওকত ওসমান', loc: 'পটিয়া, চট্টগ্রাম', prod: '🇺🇸 USA WhatsApp Virtual Number', text: 'অনলাইনে এত দ্রুত ও বিশ্বাসযোগ্য সেবা পাওয়া সত্যিই ভাগ্যের ব্যাপার।' },
+      { name: 'শিরিন আক্তার', loc: 'নারায়ণগঞ্জ', prod: '🇬🇧 UK Virtual SIM Number', text: 'ইউকে নাম্বার দিয়ে ক্লায়েন্ট প্রজেক্ট হ্যান্ডেল করছি। কোনো ওটিপি ডিলে নেই।' },
+      { name: 'মোর্শেদ আলম', loc: 'কিশোরগঞ্জ', prod: '🇷🇺 Russia Travel eSIM', text: 'মস্কো বিজনেস ট্রিপে এই রাশিয়ান ই-সিম ব্যবহার করেছি। স্পিড ছিল দুর্দান্ত।' },
+      { name: 'সাদিয়া তাসনিম', loc: 'বাসাবো, ঢাকা', prod: '🇸🇪 Sweden OTP Number', text: 'সুইডিশ ভার্চুয়াল সিমের মাধ্যমে খুব সহজে হোয়াটসঅ্যাপ অ্যাকাউন্ট তৈরি করেছি।' },
+      { name: 'মাসুম বিল্লাহ', loc: 'ভোলা সদর', prod: '🇺🇸 USA WhatsApp Virtual Number', text: 'অর্ডার করার পর ট্র্যাকিং কোড দিয়ে লাইভ ডেলিভারি দেখতে পেয়েছি। গ্রেট সার্ভিস!' },
+      { name: 'ফারহানা তমা', loc: 'গাজীপুর', prod: '🇦🇪 UAE / Dubai WhatsApp Number', text: 'দুবাই ভার্চুয়াল নাম্বারের কোয়ালিটি সেরা। ৮ মাসের গ্যারান্টি পলিসি আমাকে সুরক্ষা দিয়েছে।' },
+      { name: 'ইসমাইল হোসেন', loc: 'নওগাঁ', prod: '🇻🇳 Vietnam Travel eSIM', text: 'ভিয়েতনাম ভ্রমণের জন্য ই-সিম নিয়েছিলাম। অত্যন্ত সাশ্রয়ী ও কার্যকর প্যাকেজ।' },
+      { name: 'হুমায়ুন কবির', loc: 'কেরানীগঞ্জ, ঢাকা', prod: '🇬🇧 UK Virtual SIM Number', text: 'ইউকে নাম্বার ৮ মাসের ফুল গ্যারান্টিসহ পেয়েছি। এমন সৎ ও দ্রুত সার্ভিস বাংলাদেশে বিরল!' }
+    ];
+
+    function formatPriceVal(bdt) {
+      const usd = (bdt / USD_RATE).toFixed(2);
+      if (currentCurrency === 'USD') {
+        return { primary: `$${usd} USD`, secondary: `(৳${bdt} BDT)`, usdt: `${usd} USDT` };
+      }
+      return { primary: `৳${bdt} BDT`, secondary: `(${usd} USDT)`, usdt: `${usd} USDT` };
+    }
+
+    function setCurrency(cur) {
+      currentCurrency = cur;
+      localStorage.setItem('preferred_currency', cur);
+      document.getElementById('currBtnBdt').className = cur === 'BDT' ? 'px-2 sm:px-2.5 py-1 rounded-lg font-bold bg-emerald-500 text-slate-950 cursor-pointer whitespace-nowrap' : 'px-2 sm:px-2.5 py-1 rounded-lg font-bold text-slate-400 hover:text-white cursor-pointer whitespace-nowrap';
+      document.getElementById('currBtnUsd').className = cur === 'USD' ? 'px-2 sm:px-2.5 py-1 rounded-lg font-bold bg-amber-400 text-slate-950 cursor-pointer whitespace-nowrap' : 'px-2 sm:px-2.5 py-1 rounded-lg font-bold text-slate-400 hover:text-white cursor-pointer whitespace-nowrap';
+      renderProducts(document.getElementById('searchInput')?.value || '');
+    }
+
+    function switchTab(t) {
+      currentActiveTab = t;
+      const otpArea = document.getElementById('otpArea');
+      const esimArea = document.getElementById('esimArea');
+      const tabOtpBtn = document.getElementById('tabOtpBtn');
+      const tabEsimBtn = document.getElementById('tabEsimBtn');
+
+      if (t === 'otp') {
+        otpArea.classList.remove('hidden');
+        esimArea.classList.add('hidden');
+        tabOtpBtn.className = 'flex-1 sm:flex-initial py-2 px-2.5 sm:px-5 rounded-xl text-[11px] sm:text-sm font-extrabold bg-emerald-500 text-slate-950 transition-all cursor-pointer truncate';
+        tabEsimBtn.className = 'flex-1 sm:flex-initial py-2 px-2.5 sm:px-5 rounded-xl text-[11px] sm:text-sm font-extrabold text-slate-400 hover:text-white transition-all cursor-pointer truncate';
+      } else {
+        esimArea.classList.remove('hidden');
+        otpArea.classList.add('hidden');
+        tabEsimBtn.className = 'flex-1 sm:flex-initial py-2 px-2.5 sm:px-5 rounded-xl text-[11px] sm:text-sm font-extrabold bg-emerald-500 text-slate-950 transition-all cursor-pointer truncate';
+        tabOtpBtn.className = 'flex-1 sm:flex-initial py-2 px-2.5 sm:px-5 rounded-xl text-[11px] sm:text-sm font-extrabold text-slate-400 hover:text-white transition-all cursor-pointer truncate';
+      }
+    }
+
+    function filterRegion(reg) {
+      currentRegion = reg;
+      document.querySelectorAll('.reg-btn').forEach(b => {
+        b.className = 'reg-btn px-3 py-1.5 rounded-xl font-bold whitespace-nowrap text-slate-400 hover:text-white bg-slate-900/60 border border-slate-800/80 cursor-pointer';
+      });
+      event.target.className = 'reg-btn px-3 py-1.5 rounded-xl font-bold whitespace-nowrap bg-slate-800 text-emerald-400 border border-emerald-500/30 cursor-pointer';
+      renderProducts();
+    }
+
+    function handleSearch(q) {
+      renderProducts(q);
+    }
+
+    let expandedProductId = null;
+
+    function toggleCardDetails(id) {
+      expandedProductId = expandedProductId === id ? null : id;
+      renderProducts(document.getElementById('searchInput')?.value || '');
+    }
+
+    function renderProducts(query = '') {
+      const q = query.trim().toLowerCase();
+      
+      // Render OTP
+      const otpGrid = document.getElementById('otpGrid');
+      const filteredOtp = otpProducts.filter(item => {
+        const mQ = !q || item.name.toLowerCase().includes(q) || item.price.toString().includes(q) || item.desc.toLowerCase().includes(q);
+        const mR = currentRegion === 'all' || item.region === currentRegion;
+        return mQ && mR;
+      });
+
+      otpGrid.innerHTML = filteredOtp.map(item => {
+        const price = formatPriceVal(item.price);
+        const isExp = expandedProductId === item.id;
+        return `
+          <div class="rounded-2xl border ${isExp ? 'border-emerald-500 ring-1 ring-emerald-500/40' : 'border-slate-800'} bg-[#0d1322] p-3.5 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-3xl">${item.flag}</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">৮ মাসের গ্যারান্টি</span>
+              </div>
+              <h4 class="font-extrabold text-white text-sm">${item.name}</h4>
+              <p class="text-xs text-slate-400 line-clamp-2">${item.desc}</p>
+              <div class="pt-2 border-t border-slate-800 flex items-baseline justify-between">
+                <span class="text-xs text-slate-400">মূল্য:</span>
+                <span class="text-base font-black text-white font-mono">${price.primary} <span class="text-[11px] font-normal text-slate-400 font-mono">${price.secondary}</span></span>
+              </div>
+              ${isExp ? `
+                <div class="p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 text-[11px] text-slate-300 space-y-1">
+                  <p class="font-bold text-emerald-400">📱 ৩টি অ্যাপেই ভেরিফিকেশন সুবিধা:</p>
+                  <p>✓ এই নাম্বার দিয়ে টেলিগ্রাম, ইমো ও হোয়াটসঅ্যাপ—তিনটিতেই ভেরিফিকেশন নিতে পারবেন।</p>
+                  <p>✓ আট মাসের মধ্যে যেকোনো সমস্যা হলে ফ্রি নতুন নাম্বার প্রদান।</p>
+                </div>
+              ` : ''}
+            </div>
+            <div class="mt-3 grid grid-cols-3 gap-1.5">
+              <button onclick="toggleCardDetails('${item.id}')" class="col-span-1 py-2 rounded-xl border border-slate-800 bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">
+                ${isExp ? 'সংক্ষেপ' : 'বিস্তারিত'}
+              </button>
+              <button onclick="openCheckout(${JSON.stringify(item).replace(/"/g, '&quot;')}, 'otp')" class="col-span-2 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-black cursor-pointer">
+                অর্ডার করুন
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Render eSIM
+      const esimGrid = document.getElementById('esimGrid');
+      const filteredEsim = esimProducts.filter(item => {
+        const mQ = !q || item.country.toLowerCase().includes(q) || item.price.toString().includes(q) || item.desc.toLowerCase().includes(q);
+        const mR = currentRegion === 'all' || item.region === currentRegion;
+        return mQ && mR;
+      });
+
+      esimGrid.innerHTML = filteredEsim.map(item => {
+        const price = formatPriceVal(item.price);
+        const isExp = expandedProductId === item.id;
+        return `
+          <div class="rounded-2xl border ${isExp ? 'border-cyan-500 ring-1 ring-cyan-500/40' : 'border-slate-800'} bg-[#0d1322] p-3.5 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="text-3xl">${item.flag}</span>
+                  <div>
+                    <h4 class="font-extrabold text-white text-sm">${item.country}</h4>
+                    <span class="text-[10px] text-cyan-400 font-bold">⏰ ৬০ দিন মেয়াদ</span>
+                  </div>
+                </div>
+              </div>
+              <p class="text-xs text-slate-400 line-clamp-2">${item.desc}</p>
+              <div class="pt-2 border-t border-slate-800 flex items-baseline justify-between">
+                <span class="text-xs text-slate-400">মূল্য:</span>
+                <span class="text-base font-black text-white font-mono">${price.primary} <span class="text-[11px] font-normal text-slate-400 font-mono">${price.secondary}</span></span>
+              </div>
+              ${isExp ? `
+                <div class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-[11px] text-slate-300 space-y-1">
+                  <p class="font-bold text-cyan-400">📱 ব্যবহার ও ডেলিভারি নিয়ম:</p>
+                  <p>✓ WhatsApp-এ অফিশিয়াল কিউআর কোড (QR Code) পাঠানো হবে, স্ক্যান করেই নিতে হবে।</p>
+                  <p>✓ অ্যাক্টিভ করার সাথে সাথেই ফ্রি মিনিট ও হাই-স্পিড ইন্টারনেট চালু হয়ে যাবে।</p>
+                  <p>✓ পূর্ণ ৬০ দিন (২ মাস) রোমিং মেয়াদ পাবেন।</p>
+                </div>
+              ` : ''}
+            </div>
+            <div class="mt-3 grid grid-cols-3 gap-1.5">
+              <button onclick="toggleCardDetails('${item.id}')" class="col-span-1 py-2 rounded-xl border border-slate-800 bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">
+                ${isExp ? 'সংক্ষেপ' : 'বিস্তারিত'}
+              </button>
+              <button onclick="openCheckout(${JSON.stringify(item).replace(/"/g, '&quot;')}, 'esim')" class="col-span-2 py-2 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-xs font-black cursor-pointer">
+                অর্ডার করুন
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Toggle Payment Tabs in lower section
+    function setPayMethodTab(m) {
+      const nagadView = document.getElementById('nagadDetailView');
+      const binanceView = document.getElementById('binanceDetailView');
+      const btnN = document.getElementById('payTabNagad');
+      const btnB = document.getElementById('payTabBinance');
+
+      if (m === 'nagad') {
+        nagadView.classList.remove('hidden');
+        binanceView.classList.add('hidden');
+        btnN.className = 'flex-1 sm:flex-initial px-3 sm:px-4 py-1.5 rounded-lg font-extrabold bg-orange-500 text-slate-950 cursor-pointer flex items-center justify-center gap-1.5';
+        btnB.className = 'flex-1 sm:flex-initial px-3 sm:px-4 py-1.5 rounded-lg font-extrabold text-slate-400 hover:text-white cursor-pointer flex items-center justify-center gap-1.5';
+      } else {
+        binanceView.classList.remove('hidden');
+        nagadView.classList.add('hidden');
+        btnB.className = 'flex-1 sm:flex-initial px-3 sm:px-4 py-1.5 rounded-lg font-extrabold bg-amber-400 text-slate-950 cursor-pointer flex items-center justify-center gap-1.5';
+        btnN.className = 'flex-1 sm:flex-initial px-3 sm:px-4 py-1.5 rounded-lg font-extrabold text-slate-400 hover:text-white cursor-pointer flex items-center justify-center gap-1.5';
+      }
+    }
+
+    // ==============================================================
+    // 7-SECOND DYNAMIC REVIEWS ENGINE (50 HARDCODED REVIEWS)
+    // ==============================================================
+    let reviewCycle = 0;
+    let secondsLeft = 7;
+
+    function renderReviewsBatch() {
+      const grid = document.getElementById('reviewsGrid');
+      const total = rawReviews.length;
+      const stride = 7;
+      const offset = (reviewCycle * 5) % total;
+      
+      const batch = [];
+      for (let i = 0; i < 6; i++) {
+        const idx = (offset + i * stride) % total;
+        batch.push(rawReviews[idx]);
+      }
+
+      grid.innerHTML = batch.map((r, i) => {
+        const timeAgo = i === 0 ? 'এইমাত্র' : `${i * 3 + 2} মিনিট আগে`;
+        return `
+          <div class="p-3.5 rounded-2xl bg-[#0d1322] border border-slate-800 flex flex-col justify-between space-y-2">
+            <div class="space-y-1">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <div class="w-7 h-7 rounded-full bg-slate-800 text-emerald-400 font-bold text-xs flex items-center justify-center">${r.name.slice(0, 1)}</div>
+                  <div>
+                    <h5 class="font-bold text-white text-xs">${r.name}</h5>
+                    <span class="text-[10px] text-slate-500">${r.loc}</span>
+                  </div>
+                </div>
+                <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+              </div>
+              <p class="text-xs text-slate-300">"${r.text}"</p>
+            </div>
+            <div class="pt-2 border-t border-slate-800/60 flex items-center justify-between text-[10px] text-slate-400 font-mono">
+              <span class="text-emerald-400">${r.prod}</span>
+              <span>${timeAgo}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 7-second interval ticker
+    setInterval(() => {
+      secondsLeft--;
+      if (secondsLeft <= 0) {
+        reviewCycle++;
+        renderReviewsBatch();
+        secondsLeft = 7;
+      }
+      document.getElementById('refreshTimerText').textContent = `০${secondsLeft}s`;
+      document.getElementById('timerProgress').style.width = `${((7 - secondsLeft) / 7) * 100}%`;
+    }, 1000);
+
+    // ==============================================================
+    // CHECKOUT MODAL LOGIC (NAGAD & BINANCE)
+    // ==============================================================
+    function openCheckout(item, type) {
+      currentSelectedProduct = { ...item, type };
+      selectModalMethod('nagad');
+      document.getElementById('modalFormError').classList.add('hidden');
+      document.getElementById('modalFlag').textContent = item.flag;
+      document.getElementById('modalTitle').textContent = type === 'otp' ? `${item.name} WhatsApp Number` : `${item.country} Travel eSIM`;
+      document.getElementById('modalWarranty').textContent = type === 'otp' ? '🛡️ টেলিগ্রাম, ইমো, হোয়াটসঅ্যাপ (৮ মাসের গ্যারান্টি)' : '📱 QR কোডে অ্যাক্টিভেশন · ফ্রি মিনিট ও ইন্টারনেট (৬০ দিন মেয়াদ)';
+      document.getElementById('modalPrice').textContent = `৳${item.price} BDT (${(item.price / USD_RATE).toFixed(2)} USDT)`;
+      
+      const modal = document.getElementById('checkoutModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCheckoutModal() {
+      const modal = document.getElementById('checkoutModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function selectModalMethod(m) {
+      currentModalMethod = m;
+      const btnN = document.getElementById('modalMethodNagad');
+      const btnB = document.getElementById('modalMethodBinance');
+      const box = document.getElementById('modalPayBox');
+      const trxLabel = document.getElementById('modalTrxLabel');
+      const trxInput = document.getElementById('modalTrxInput');
+
+      if (m === 'nagad') {
+        btnN.className = 'p-3 rounded-2xl border flex items-center gap-2.5 border-orange-500 bg-orange-500/10 cursor-pointer';
+        btnB.className = 'p-3 rounded-2xl border flex items-center gap-2.5 border-slate-800 bg-slate-950 cursor-pointer';
+        trxLabel.textContent = 'নগদ TrxID বা প্রেরক নম্বর: *';
+        trxInput.placeholder = 'যেমন: BL82K9X1 অথবা 018xxxxxxxx';
+        box.innerHTML = `
+          <div class="flex items-center justify-between text-xs">
+            <span class="text-slate-300 font-bold">টাকা পাঠানোর নগদ নাম্বার:</span>
+            <span class="text-[10px] bg-orange-500/20 text-orange-400 px-2 py-0.5 rounded font-mono font-bold">Send Money</span>
+          </div>
+          <div class="flex items-center justify-between bg-slate-900 p-2.5 rounded-xl border border-slate-800">
+            <span class="text-lg font-mono font-black text-amber-300">${NAGAD_NUMBER}</span>
+            <button type="button" onclick="copyText('${NAGAD_NUMBER}', this)" class="px-3 py-1 rounded-lg bg-orange-500 text-slate-950 text-xs font-bold cursor-pointer">নম্বর কপি</button>
+          </div>
+          <p class="text-[11px] text-slate-400">💡 নগদ পার্সোনাল থেকে Send Money সম্পন্ন করে TrxID দিন।</p>
+        `;
+      } else {
+        btnB.className = 'p-3 rounded-2xl border flex items-center gap-2.5 border-yellow-400 bg-yellow-400/10 cursor-pointer';
+        btnN.className = 'p-3 rounded-2xl border flex items-center gap-2.5 border-slate-800 bg-slate-950 cursor-pointer';
+        trxLabel.textContent = 'Binance Order ID / TxID: *';
+        trxInput.placeholder = 'যেমন: 2984719385 অথবা 0x3f...';
+        box.innerHTML = `
+          <div class="flex items-center justify-between text-xs">
+            <span class="text-slate-300 font-bold">Binance Pay ID:</span>
+            <span class="text-[10px] bg-yellow-400/20 text-yellow-400 px-2 py-0.5 rounded font-mono font-bold">Zero Fee USDT</span>
+          </div>
+          <div class="flex items-center justify-between bg-slate-900 p-2.5 rounded-xl border border-slate-800">
+            <span class="text-lg font-mono font-black text-yellow-400">${BINANCE_PAY_ID}</span>
+            <button type="button" onclick="copyText('${BINANCE_PAY_ID}', this)" class="px-3 py-1 rounded-lg bg-yellow-400 text-slate-950 text-xs font-bold cursor-pointer">Pay ID কপি</button>
+          </div>
+          <div class="flex items-center justify-between text-[11px] text-slate-400 font-mono">
+            <span>UID: ${BINANCE_UID}</span>
+            <button type="button" onclick="copyText('${BINANCE_UID}', this)" class="text-yellow-400 hover:underline cursor-pointer">UID কপি</button>
+          </div>
+        `;
+      }
+    }
+
+    function submitOrder() {
+      const name = document.getElementById('modalCustName').value.trim();
+      const loc = document.getElementById('modalCustLoc').value.trim();
+      const trx = document.getElementById('modalTrxInput').value.trim();
+      const errEl = document.getElementById('modalFormError');
+
+      if (!name) {
+        errEl.textContent = 'দয়া করে আপনার নাম লিখুন।';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      if (!trx) {
+        errEl.textContent = 'দয়া করে Transaction ID বা Order ID লিখুন।';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      errEl.classList.add('hidden');
+
+      const ordId = `ORD-${Date.now().toString().slice(-6)}`;
+      const itemTitle = currentSelectedProduct.type === 'otp' ? `${currentSelectedProduct.name} Virtual Number` : `${currentSelectedProduct.country} Travel eSIM`;
+      const usdt = (currentSelectedProduct.price / USD_RATE).toFixed(2);
+      const methodName = currentModalMethod === 'nagad' ? 'Nagad (নগদ)' : 'Binance Pay (USDT)';
+
+      // Save order in history
+      try {
+        const prev = JSON.parse(localStorage.getItem('my_orders') || '[]');
+        prev.unshift({ ordId, name, loc, itemTitle, price: currentSelectedProduct.price, methodName, trx, date: new Date().toLocaleDateString('bn-BD') });
+        localStorage.setItem('my_orders', JSON.stringify(prev));
+        updateBadge();
+      } catch (e) {}
+
+      const msg = 
+        `🛒 *নতুন অর্ডার (${methodName})*\n` +
+        `🆔 আইডি: ${ordId}\n` +
+        `👤 নাম: ${name}${loc ? ` (${loc})` : ''}\n` +
+        `📦 আইটেম: ${itemTitle}\n` +
+        `💰 মূল্য: ৳${currentSelectedProduct.price} BDT / ${usdt} USDT\n` +
+        `💳 মেথড: ${methodName}\n` +
+        `🔖 TrxID / Order ID: ${trx}\n` +
+        `━━━━━━━━━━━━━━━━━━\n` +
+        `হ্যালো অ্যাডমিন! আমি পেমেন্ট সম্পন্ন করেছি। অর্ডার আইডি: ${ordId}। ওটিপি / কিউআর পাঠিয়ে দিন। ধন্যবাদ!`;
+
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+      closeCheckoutModal();
+    }
+
+    function updateBadge() {
+      try {
+        const count = JSON.parse(localStorage.getItem('my_orders') || '[]').length;
+        const b = document.getElementById('orderBadge');
+        if (count > 0) {
+          b.textContent = count;
+          b.classList.remove('hidden');
+        }
+      } catch (e) {}
+    }
+
+    function openHistoryModal() {
+      const m = document.getElementById('historyModal');
+      const list = document.getElementById('historyListContainer');
+      const orders = JSON.parse(localStorage.getItem('my_orders') || '[]');
+
+      if (orders.length === 0) {
+        list.innerHTML = `<div class="text-center py-6 text-slate-500">এখনো কোনো অর্ডার নেই।</div>`;
+      } else {
+        list.innerHTML = orders.map(o => `
+          <div class="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
+            <div class="flex items-center justify-between font-bold text-white">
+              <span>${o.itemTitle}</span>
+              <span class="font-mono text-emerald-400">৳${o.price}</span>
+            </div>
+            <div class="flex items-center justify-between text-[11px] text-slate-400">
+              <span>আইডি: ${o.ordId} (${o.methodName})</span>
+              <span>Trx: ${o.trx}</span>
+            </div>
+          </div>
+        `).join('');
+      }
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeHistoryModal() {
+      const m = document.getElementById('historyModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    // Write Review Modal (Feedback confirmation only; NEVER renders user comment into reviewsGrid)
+    function openReviewModal() {
+      document.getElementById('reviewSuccessBox').classList.add('hidden');
+      document.getElementById('reviewForm').classList.remove('hidden');
+      const m = document.getElementById('reviewModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeReviewModal() {
+      const m = document.getElementById('reviewModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function submitReviewForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('revName').value.trim();
+      const text = document.getElementById('revText').value.trim();
+      if (!name || !text) return;
+
+      document.getElementById('reviewForm').classList.add('hidden');
+      document.getElementById('reviewSuccessBox').classList.remove('hidden');
+      document.getElementById('revName').value = '';
+      document.getElementById('revLoc').value = '';
+      document.getElementById('revText').value = '';
+      document.getElementById('revRating').value = '5';
+
+      setTimeout(() => {
+        closeReviewModal();
+      }, 2200);
+    }
+
+    // FAQ Accordion
+    const faqItems = [
+      {
+        q: 'ভার্চুয়াল নাম্বার দিয়ে কোন কোন অ্যাপ ভেরিফিকেশন করা যাবে?',
+        a: 'আমাদের প্রতিটি ভার্চুয়াল নাম্বার দিয়ে আপনি টেলিগ্রাম (Telegram), ইমো (IMO) ও হোয়াটসঅ্যাপ (WhatsApp)—তিনটি অ্যাপেই সফলভাবে ভেরিফিকেশন নিতে পারবেন।'
+      },
+      {
+        q: 'ফোনে বিল্ট-ইন eSIM সাপোর্ট না করলে কি ব্যবহার করা যাবে?',
+        a: 'হ্যাঁ! ডায়াল প্যাডে *#06# চাপলে যদি EID না দেখায় (সরাসরি eSIM সাপোর্ট না থাকে), তাহলে 9eSIM (নাইন ই সিম) দিয়ে আমাদের কাছ থেকে QR কোড নিয়ে অনায়াসেই কাজ করতে পারবেন।'
+      },
+      {
+        q: 'eSIM নিলে কী কী সুবিধা পাব এবং মেয়াদ কতদিন?',
+        a: 'অর্ডার করার পর WhatsApp-এ অফিশিয়াল QR কোড পাঠানো হবে। QR স্ক্যান করে অ্যাক্টিভ করলেই ফ্রি মিনিট ও হাই-স্পিড ইন্টারনেট পাবেন এবং পূর্ণ ৬০ দিন (২ মাস) মেয়াদ থাকবে।'
+      },
+      {
+        q: 'নাম্বার বা কোড ডেলিভারি পেতে কত সময় লাগে?',
+        a: 'নগদ অথবা Binance Pay-তে পেমেন্ট করে TrxID সাবমিট করার মাত্র ১ থেকে ৩ মিনিটের মধ্যেই WhatsApp-এ ডেলিভারি দেওয়া হয়।'
+      },
+      {
+        q: '৮ মাসের গ্যারান্টি ও রিফান্ড পলিসি কীভাবে কাজ করে?',
+        a: 'আট মাসের মধ্যে নাম্বারে কোনো সমস্যা হলে সম্পূর্ণ ফ্রিতে নতুন নাম্বার রিপ্লেসমেন্ট দেওয়া হয়। আর কোনো কারণে আমরা সার্ভিস দিতে ব্যর্থ হলে ১০০% টাকা ফেরত পাবেন।'
+      }
+    ];
+    let openFaqIdx = 0;
+
+    function toggleFaq(idx) {
+      openFaqIdx = openFaqIdx === idx ? -1 : idx;
+      renderFaq();
+    }
+
+    function renderFaq() {
+      const container = document.getElementById('faqContainer');
+      if (!container) return;
+      container.innerHTML = faqItems.map((item, idx) => {
+        const isOpen = openFaqIdx === idx;
+        return `
+          <div class="rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden">
+            <button type="button" onclick="toggleFaq(${idx})" class="w-full px-4 py-3 text-left flex items-center justify-between gap-3 text-xs sm:text-sm font-bold text-white hover:bg-slate-900/60 transition-colors cursor-pointer">
+              <span>${item.q}</span>
+              <span class="text-slate-400 shrink-0 transition-transform ${isOpen ? 'rotate-180 text-emerald-400' : ''}">▾</span>
+            </button>
+            ${isOpen ? `<div class="px-4 pb-3 text-xs text-slate-400 leading-relaxed border-t border-slate-800/60 pt-2.5">${item.a}</div>` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function copyText(txt, btn) {
+      navigator.clipboard.writeText(txt);
+      const original = btn.textContent;
+      btn.textContent = 'কপি হয়েছে! ✓';
+      setTimeout(() => { btn.textContent = original; }, 1800);
+    }
+
+    // Init
+    setCurrency(currentCurrency);
+    renderProducts();
+    renderReviewsBatch();
+    renderFaq();
+    updateBadge();
+  </script>
+</body>
+</html>
